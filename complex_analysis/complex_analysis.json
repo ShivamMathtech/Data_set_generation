@@ -1,0 +1,5002 @@
+[
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\0.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\1.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\2.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\3.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\4.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\5.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 3 i)",
+        "image": "complex_analysis\\images\\6.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + i\\right|",
+        "image": "complex_analysis\\images\\7.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\8.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\9.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\10.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\11.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\12.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\13.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\14.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\15.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\16.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\17.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\18.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\19.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\20.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\21.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\22.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - i",
+        "image": "complex_analysis\\images\\23.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 4 i)",
+        "image": "complex_analysis\\images\\24.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 + i",
+        "image": "complex_analysis\\images\\25.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\26.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\27.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 3 i\\right|",
+        "image": "complex_analysis\\images\\28.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 5 i)",
+        "image": "complex_analysis\\images\\29.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\30.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\31.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\32.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\33.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 3 i\\right|",
+        "image": "complex_analysis\\images\\34.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "5 + 3 i",
+        "image": "complex_analysis\\images\\35.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 - 3 i",
+        "image": "complex_analysis\\images\\36.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 - i",
+        "image": "complex_analysis\\images\\37.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\38.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 5 i)",
+        "image": "complex_analysis\\images\\39.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\40.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\41.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 5 i",
+        "image": "complex_analysis\\images\\42.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\43.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 + 3 i",
+        "image": "complex_analysis\\images\\44.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\45.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "- 2 i",
+        "image": "complex_analysis\\images\\46.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\47.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\48.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\49.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\50.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 3 i)",
+        "image": "complex_analysis\\images\\51.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\52.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\53.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\54.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + 5 i",
+        "image": "complex_analysis\\images\\55.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\56.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\57.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\58.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\59.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\60.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 4 i)",
+        "image": "complex_analysis\\images\\61.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 2 i)",
+        "image": "complex_analysis\\images\\62.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\63.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\64.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\65.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\66.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\67.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\68.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 5 i\\right|",
+        "image": "complex_analysis\\images\\69.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\70.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\71.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\72.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\73.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 3 i)",
+        "image": "complex_analysis\\images\\74.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\75.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\76.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\77.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\78.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - i",
+        "image": "complex_analysis\\images\\79.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 5 i",
+        "image": "complex_analysis\\images\\80.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\81.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 3 i)",
+        "image": "complex_analysis\\images\\82.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\83.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\84.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 - 3 i",
+        "image": "complex_analysis\\images\\85.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\86.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 5 i)",
+        "image": "complex_analysis\\images\\87.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\88.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 3 i",
+        "image": "complex_analysis\\images\\89.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 3 i\\right|",
+        "image": "complex_analysis\\images\\90.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\91.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 2 i\\right|",
+        "image": "complex_analysis\\images\\92.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\93.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\94.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\95.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 - 2 i",
+        "image": "complex_analysis\\images\\96.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\97.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\98.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\99.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\100.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\101.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\102.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\103.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\104.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 3 i\\right|",
+        "image": "complex_analysis\\images\\105.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\106.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\107.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + 2 i",
+        "image": "complex_analysis\\images\\108.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\109.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 + 5 i",
+        "image": "complex_analysis\\images\\110.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\111.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 5 i",
+        "image": "complex_analysis\\images\\112.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\113.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\114.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 2 i\\right|",
+        "image": "complex_analysis\\images\\115.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\116.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\117.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\118.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\119.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\120.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\121.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\122.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 4 i\\right|",
+        "image": "complex_analysis\\images\\123.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\124.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\125.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\126.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\127.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - 2 i",
+        "image": "complex_analysis\\images\\128.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\129.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + i\\right|",
+        "image": "complex_analysis\\images\\130.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\131.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\132.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\133.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\134.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\135.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 + 4 i",
+        "image": "complex_analysis\\images\\136.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "- 3 i",
+        "image": "complex_analysis\\images\\137.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 4 i)",
+        "image": "complex_analysis\\images\\138.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\139.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\140.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 5 i)",
+        "image": "complex_analysis\\images\\141.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\142.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\143.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 3 i)",
+        "image": "complex_analysis\\images\\144.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\145.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\146.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\147.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\148.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\149.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\150.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\151.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\152.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 5 i)",
+        "image": "complex_analysis\\images\\153.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\154.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\155.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\156.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\157.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\158.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\159.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 + 3 i",
+        "image": "complex_analysis\\images\\160.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\161.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\162.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 4 i)",
+        "image": "complex_analysis\\images\\163.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 - 5 i",
+        "image": "complex_analysis\\images\\164.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\165.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\166.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\167.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\168.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\169.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\170.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\171.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 4 i\\right|",
+        "image": "complex_analysis\\images\\172.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\173.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\174.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\175.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\176.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\177.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 2 i)",
+        "image": "complex_analysis\\images\\178.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\179.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\180.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 4 i",
+        "image": "complex_analysis\\images\\181.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\182.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\183.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\184.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\185.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\186.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\187.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 3 i)",
+        "image": "complex_analysis\\images\\188.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\189.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + i)",
+        "image": "complex_analysis\\images\\190.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\191.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\192.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 2 i)",
+        "image": "complex_analysis\\images\\193.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\194.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\195.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\196.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\197.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + 5 i",
+        "image": "complex_analysis\\images\\198.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 2 i\\right|",
+        "image": "complex_analysis\\images\\199.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 3 i",
+        "image": "complex_analysis\\images\\200.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\201.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\202.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\203.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\204.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\205.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\206.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\207.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\208.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\209.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\210.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\211.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\212.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 3 i\\right|",
+        "image": "complex_analysis\\images\\213.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 + 5 i",
+        "image": "complex_analysis\\images\\214.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\215.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\216.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\217.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\218.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\219.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\220.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\221.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\222.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\223.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 + 4 i",
+        "image": "complex_analysis\\images\\224.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\225.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\226.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 4 i\\right|",
+        "image": "complex_analysis\\images\\227.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\228.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\229.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\230.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\231.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\232.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\233.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + i)",
+        "image": "complex_analysis\\images\\234.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\235.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 + 3 i",
+        "image": "complex_analysis\\images\\236.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\237.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 - 3 i",
+        "image": "complex_analysis\\images\\238.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\239.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\240.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\241.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\242.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\243.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 4 i)",
+        "image": "complex_analysis\\images\\244.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\245.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\246.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 2 i",
+        "image": "complex_analysis\\images\\247.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\248.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\249.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\250.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2",
+        "image": "complex_analysis\\images\\251.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\252.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 4 i)",
+        "image": "complex_analysis\\images\\253.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - 5 i",
+        "image": "complex_analysis\\images\\254.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 3 i)",
+        "image": "complex_analysis\\images\\255.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\256.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 4 i)",
+        "image": "complex_analysis\\images\\257.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\258.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\259.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\260.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\261.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 3 i)",
+        "image": "complex_analysis\\images\\262.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\263.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 3 i)",
+        "image": "complex_analysis\\images\\264.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\265.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\266.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 3 i",
+        "image": "complex_analysis\\images\\267.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\268.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\269.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 5 i\\right|",
+        "image": "complex_analysis\\images\\270.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 4 i)",
+        "image": "complex_analysis\\images\\271.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\272.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\273.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\274.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\275.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\276.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 5 i",
+        "image": "complex_analysis\\images\\277.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 5 i\\right|",
+        "image": "complex_analysis\\images\\278.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 3 i\\right|",
+        "image": "complex_analysis\\images\\279.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\280.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "- 4 i",
+        "image": "complex_analysis\\images\\281.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + i",
+        "image": "complex_analysis\\images\\282.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 5 i",
+        "image": "complex_analysis\\images\\283.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 3 i)",
+        "image": "complex_analysis\\images\\284.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 5 i",
+        "image": "complex_analysis\\images\\285.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 3 i\\right|",
+        "image": "complex_analysis\\images\\286.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 5 i\\right|",
+        "image": "complex_analysis\\images\\287.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\288.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - 4 i",
+        "image": "complex_analysis\\images\\289.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 - 2 i",
+        "image": "complex_analysis\\images\\290.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\291.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 4 i)",
+        "image": "complex_analysis\\images\\292.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 2 i\\right|",
+        "image": "complex_analysis\\images\\293.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\294.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + i",
+        "image": "complex_analysis\\images\\295.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\296.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 + i",
+        "image": "complex_analysis\\images\\297.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\298.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 3 i\\right|",
+        "image": "complex_analysis\\images\\299.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\300.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\301.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\302.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\303.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\304.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\305.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 4 i",
+        "image": "complex_analysis\\images\\306.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\307.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "0",
+        "image": "complex_analysis\\images\\308.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\309.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 5 i\\right|",
+        "image": "complex_analysis\\images\\310.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\311.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\312.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\313.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\314.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\315.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 4 i)",
+        "image": "complex_analysis\\images\\316.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\317.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\318.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\319.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + i\\right|",
+        "image": "complex_analysis\\images\\320.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\321.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 2 i\\right|",
+        "image": "complex_analysis\\images\\322.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 2 i)",
+        "image": "complex_analysis\\images\\323.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\324.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 4 i",
+        "image": "complex_analysis\\images\\325.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\326.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\327.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 2 i)",
+        "image": "complex_analysis\\images\\328.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 3 i)",
+        "image": "complex_analysis\\images\\329.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\330.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 5 i)",
+        "image": "complex_analysis\\images\\331.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\332.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 3 i\\right|",
+        "image": "complex_analysis\\images\\333.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\334.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\335.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 2 i\\right|",
+        "image": "complex_analysis\\images\\336.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\337.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\338.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\339.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\340.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 3 i\\right|",
+        "image": "complex_analysis\\images\\341.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - 4 i",
+        "image": "complex_analysis\\images\\342.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\343.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\344.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + i\\right|",
+        "image": "complex_analysis\\images\\345.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\346.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\347.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\348.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 3 i)",
+        "image": "complex_analysis\\images\\349.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\350.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 3 i\\right|",
+        "image": "complex_analysis\\images\\351.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\352.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\353.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\354.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\355.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\356.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\357.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\358.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\359.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\360.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 - 2 i",
+        "image": "complex_analysis\\images\\361.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\362.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\363.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\364.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\365.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\366.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 3 i)",
+        "image": "complex_analysis\\images\\367.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\368.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\369.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\370.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\371.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 5 i\\right|",
+        "image": "complex_analysis\\images\\372.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - 2 i",
+        "image": "complex_analysis\\images\\373.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 5 i)",
+        "image": "complex_analysis\\images\\374.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\375.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\376.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\377.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\378.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 5 i)",
+        "image": "complex_analysis\\images\\379.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\380.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\381.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\382.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\383.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\384.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\385.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\386.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\387.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\388.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\389.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\390.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\391.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\392.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\393.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 3 i",
+        "image": "complex_analysis\\images\\394.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\395.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\396.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\397.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + i)",
+        "image": "complex_analysis\\images\\398.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\399.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\400.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 + 2 i",
+        "image": "complex_analysis\\images\\401.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\402.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - 4 i",
+        "image": "complex_analysis\\images\\403.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 4 i\\right|",
+        "image": "complex_analysis\\images\\404.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\405.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\406.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\407.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 2 i\\right|",
+        "image": "complex_analysis\\images\\408.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\409.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\410.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\411.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - 4 i",
+        "image": "complex_analysis\\images\\412.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - i",
+        "image": "complex_analysis\\images\\413.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\414.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\415.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\416.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\417.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\418.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 3 i)",
+        "image": "complex_analysis\\images\\419.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\420.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 5 i\\right|",
+        "image": "complex_analysis\\images\\421.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\422.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + i\\right|",
+        "image": "complex_analysis\\images\\423.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\424.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 + i",
+        "image": "complex_analysis\\images\\425.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\426.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\427.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\428.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\429.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\430.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\431.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\432.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\433.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + i)",
+        "image": "complex_analysis\\images\\434.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 - 2 i",
+        "image": "complex_analysis\\images\\435.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\436.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 2 i\\right|",
+        "image": "complex_analysis\\images\\437.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 2 i",
+        "image": "complex_analysis\\images\\438.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\439.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 + 3 i",
+        "image": "complex_analysis\\images\\440.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\441.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\442.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 3 i\\right|",
+        "image": "complex_analysis\\images\\443.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 - 2 i",
+        "image": "complex_analysis\\images\\444.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\445.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\446.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\447.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\448.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\449.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\450.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 + 5 i",
+        "image": "complex_analysis\\images\\451.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\452.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\453.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 + i",
+        "image": "complex_analysis\\images\\454.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\455.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 2 i\\right|",
+        "image": "complex_analysis\\images\\456.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\457.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - i",
+        "image": "complex_analysis\\images\\458.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\459.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\460.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\461.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 5 i)",
+        "image": "complex_analysis\\images\\462.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\463.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\464.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\465.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 + i",
+        "image": "complex_analysis\\images\\466.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\467.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 + 4 i",
+        "image": "complex_analysis\\images\\468.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\469.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\470.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\471.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "- 3 i",
+        "image": "complex_analysis\\images\\472.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\473.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\474.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\475.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\476.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 - 3 i",
+        "image": "complex_analysis\\images\\477.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\478.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + i\\right|",
+        "image": "complex_analysis\\images\\479.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 2 i)",
+        "image": "complex_analysis\\images\\480.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\481.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 4 i\\right|",
+        "image": "complex_analysis\\images\\482.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 3 i)",
+        "image": "complex_analysis\\images\\483.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\484.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\485.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\486.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\487.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\488.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\489.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 - 3 i",
+        "image": "complex_analysis\\images\\490.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\491.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\492.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\493.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\494.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\495.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\496.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 2 i)",
+        "image": "complex_analysis\\images\\497.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\498.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\499.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\500.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\501.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\502.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\503.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\504.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\505.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + i\\right|",
+        "image": "complex_analysis\\images\\506.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\507.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\508.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\509.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\510.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\511.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 2 i\\right|",
+        "image": "complex_analysis\\images\\512.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\513.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\514.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\515.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 2 i\\right|",
+        "image": "complex_analysis\\images\\516.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\517.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 4 i)",
+        "image": "complex_analysis\\images\\518.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 4 i)",
+        "image": "complex_analysis\\images\\519.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 4 i)",
+        "image": "complex_analysis\\images\\520.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\521.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\522.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\523.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\524.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\525.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\526.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\527.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3",
+        "image": "complex_analysis\\images\\528.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\529.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\530.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 3 i",
+        "image": "complex_analysis\\images\\531.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 2 i)",
+        "image": "complex_analysis\\images\\532.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 3 i\\right|",
+        "image": "complex_analysis\\images\\533.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\534.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\535.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\536.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\537.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\538.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\539.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + 2 i",
+        "image": "complex_analysis\\images\\540.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\541.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\542.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\543.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\544.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 + 3 i",
+        "image": "complex_analysis\\images\\545.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\546.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\547.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\548.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 2 i",
+        "image": "complex_analysis\\images\\549.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\550.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + 3 i",
+        "image": "complex_analysis\\images\\551.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\552.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\553.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\554.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\555.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\556.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\557.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "- i",
+        "image": "complex_analysis\\images\\558.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\559.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\560.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\561.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - 2 i",
+        "image": "complex_analysis\\images\\562.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 3 i",
+        "image": "complex_analysis\\images\\563.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 - 3 i",
+        "image": "complex_analysis\\images\\564.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 - 3 i",
+        "image": "complex_analysis\\images\\565.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\566.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\567.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 4 i)",
+        "image": "complex_analysis\\images\\568.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\569.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\570.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\571.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\572.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 4 i)",
+        "image": "complex_analysis\\images\\573.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\574.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - 2 i",
+        "image": "complex_analysis\\images\\575.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\576.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\577.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 3 i",
+        "image": "complex_analysis\\images\\578.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\579.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\580.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\581.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\582.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\583.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\584.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\585.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3",
+        "image": "complex_analysis\\images\\586.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 4 i\\right|",
+        "image": "complex_analysis\\images\\587.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 + 2 i",
+        "image": "complex_analysis\\images\\588.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\589.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\590.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 4 i\\right|",
+        "image": "complex_analysis\\images\\591.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\592.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\593.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\594.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\595.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\596.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 4 i\\right|",
+        "image": "complex_analysis\\images\\597.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 4 i\\right|",
+        "image": "complex_analysis\\images\\598.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\599.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "i",
+        "image": "complex_analysis\\images\\600.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\601.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\602.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\603.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\604.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\605.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\606.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 2 i)",
+        "image": "complex_analysis\\images\\607.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 4 i\\right|",
+        "image": "complex_analysis\\images\\608.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\609.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\610.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\611.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\612.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 2 i)",
+        "image": "complex_analysis\\images\\613.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\614.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\615.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\616.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\617.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\618.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\619.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\620.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\621.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 - 4 i",
+        "image": "complex_analysis\\images\\622.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 3 i\\right|",
+        "image": "complex_analysis\\images\\623.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\624.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\625.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\626.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 - 4 i",
+        "image": "complex_analysis\\images\\627.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "5 i",
+        "image": "complex_analysis\\images\\628.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 5 i\\right|",
+        "image": "complex_analysis\\images\\629.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\630.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\631.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\632.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\633.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\634.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\635.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\636.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\637.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\638.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + i\\right|",
+        "image": "complex_analysis\\images\\639.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 5 i\\right|",
+        "image": "complex_analysis\\images\\640.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 + 5 i",
+        "image": "complex_analysis\\images\\641.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 - i",
+        "image": "complex_analysis\\images\\642.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\643.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\644.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\645.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\646.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\647.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + i)",
+        "image": "complex_analysis\\images\\648.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + i)",
+        "image": "complex_analysis\\images\\649.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\650.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 2 i\\right|",
+        "image": "complex_analysis\\images\\651.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\652.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\653.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\654.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 - 4 i",
+        "image": "complex_analysis\\images\\655.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\656.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 3 i\\right|",
+        "image": "complex_analysis\\images\\657.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\658.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\659.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\660.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 i",
+        "image": "complex_analysis\\images\\661.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\662.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\663.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\664.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 3 i\\right|",
+        "image": "complex_analysis\\images\\665.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\666.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\667.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 5 i\\right|",
+        "image": "complex_analysis\\images\\668.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 2 i\\right|",
+        "image": "complex_analysis\\images\\669.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\670.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\671.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 4 i\\right|",
+        "image": "complex_analysis\\images\\672.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1",
+        "image": "complex_analysis\\images\\673.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\674.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 3 i)",
+        "image": "complex_analysis\\images\\675.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\676.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\677.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\678.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\679.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\680.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 - 4 i",
+        "image": "complex_analysis\\images\\681.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 4 i)",
+        "image": "complex_analysis\\images\\682.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 4 i)",
+        "image": "complex_analysis\\images\\683.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 + 2 i",
+        "image": "complex_analysis\\images\\684.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\685.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\686.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\687.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\688.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 - 5 i",
+        "image": "complex_analysis\\images\\689.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\690.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + i\\right|",
+        "image": "complex_analysis\\images\\691.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\692.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\693.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\694.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\695.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\696.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 2 i)",
+        "image": "complex_analysis\\images\\697.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\698.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\699.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\700.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\701.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\702.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\703.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\704.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\705.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 3 i\\right|",
+        "image": "complex_analysis\\images\\706.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\707.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\708.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\709.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\710.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 2 i",
+        "image": "complex_analysis\\images\\711.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\712.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\713.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\714.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\715.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\716.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\717.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\718.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\719.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\720.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\721.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + i",
+        "image": "complex_analysis\\images\\722.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\723.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\724.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\725.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\726.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\727.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\728.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\729.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\730.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 3 i",
+        "image": "complex_analysis\\images\\731.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 3 i\\right|",
+        "image": "complex_analysis\\images\\732.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\733.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\734.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 2 i",
+        "image": "complex_analysis\\images\\735.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 3 i",
+        "image": "complex_analysis\\images\\736.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 4 i)",
+        "image": "complex_analysis\\images\\737.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1",
+        "image": "complex_analysis\\images\\738.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + i\\right|",
+        "image": "complex_analysis\\images\\739.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\740.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\741.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\742.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\743.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\744.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - 5 i",
+        "image": "complex_analysis\\images\\745.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\746.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\747.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + i\\right|",
+        "image": "complex_analysis\\images\\748.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\749.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\750.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\751.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\752.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 5 i\\right|",
+        "image": "complex_analysis\\images\\753.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 5 i)",
+        "image": "complex_analysis\\images\\754.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 2 i)",
+        "image": "complex_analysis\\images\\755.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 3 i\\right|",
+        "image": "complex_analysis\\images\\756.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\757.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\758.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\759.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 3 i)",
+        "image": "complex_analysis\\images\\760.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 - 2 i",
+        "image": "complex_analysis\\images\\761.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\762.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5",
+        "image": "complex_analysis\\images\\763.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\764.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\765.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\766.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\767.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 3 i)",
+        "image": "complex_analysis\\images\\768.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\769.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\770.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\771.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\772.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 2 i\\right|",
+        "image": "complex_analysis\\images\\773.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\774.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 2 i)",
+        "image": "complex_analysis\\images\\775.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "3 - 4 i",
+        "image": "complex_analysis\\images\\776.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\777.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 4 i\\right|",
+        "image": "complex_analysis\\images\\778.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\779.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\780.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\781.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\782.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 2 i\\right|",
+        "image": "complex_analysis\\images\\783.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 4 i\\right|",
+        "image": "complex_analysis\\images\\784.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 5 i\\right|",
+        "image": "complex_analysis\\images\\785.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\786.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\787.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\788.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\789.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 + 5 i",
+        "image": "complex_analysis\\images\\790.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\791.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 - 5 i",
+        "image": "complex_analysis\\images\\792.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 - i",
+        "image": "complex_analysis\\images\\793.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\794.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\795.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\796.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\797.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\798.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\799.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\800.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\801.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\802.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\803.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\804.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "5 - i",
+        "image": "complex_analysis\\images\\805.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\806.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\807.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + i",
+        "image": "complex_analysis\\images\\808.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2",
+        "image": "complex_analysis\\images\\809.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\810.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + i)",
+        "image": "complex_analysis\\images\\811.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 4 i)",
+        "image": "complex_analysis\\images\\812.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\813.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 3 i\\right|",
+        "image": "complex_analysis\\images\\814.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\815.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\816.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 5 i",
+        "image": "complex_analysis\\images\\817.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 3 i)",
+        "image": "complex_analysis\\images\\818.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 5 i)",
+        "image": "complex_analysis\\images\\819.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 2 i\\right|",
+        "image": "complex_analysis\\images\\820.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 3 i\\right|",
+        "image": "complex_analysis\\images\\821.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 - 4 i",
+        "image": "complex_analysis\\images\\822.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\823.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\824.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 5 i)",
+        "image": "complex_analysis\\images\\825.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\826.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 5 i\\right|",
+        "image": "complex_analysis\\images\\827.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\828.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\829.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\830.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 3 i\\right|",
+        "image": "complex_analysis\\images\\831.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\832.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\833.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 5 i)",
+        "image": "complex_analysis\\images\\834.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\835.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\836.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 2 i\\right|",
+        "image": "complex_analysis\\images\\837.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\838.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\839.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 4 i\\right|",
+        "image": "complex_analysis\\images\\840.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\841.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\842.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\843.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\844.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-4 - 2 i",
+        "image": "complex_analysis\\images\\845.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 2 i)",
+        "image": "complex_analysis\\images\\846.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + i\\right|",
+        "image": "complex_analysis\\images\\847.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\848.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\849.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\850.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\851.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\852.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\853.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "1 + 5 i",
+        "image": "complex_analysis\\images\\854.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\855.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\856.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 5 i\\right|",
+        "image": "complex_analysis\\images\\857.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\858.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\859.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\860.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\861.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\862.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\863.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\864.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 - 2 i",
+        "image": "complex_analysis\\images\\865.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\866.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\867.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\868.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + i",
+        "image": "complex_analysis\\images\\869.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\870.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\871.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\872.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\873.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\874.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\875.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\876.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(2 + 5 i)",
+        "image": "complex_analysis\\images\\877.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + i)",
+        "image": "complex_analysis\\images\\878.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 3 i\\right|",
+        "image": "complex_analysis\\images\\879.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\880.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\881.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\882.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 5 i",
+        "image": "complex_analysis\\images\\883.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 5 i)",
+        "image": "complex_analysis\\images\\884.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\885.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 5 i\\right|",
+        "image": "complex_analysis\\images\\886.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\887.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\888.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + i)",
+        "image": "complex_analysis\\images\\889.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\890.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\891.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\892.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\893.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 2 i\\right|",
+        "image": "complex_analysis\\images\\894.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\895.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 - i",
+        "image": "complex_analysis\\images\\896.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 2 i)",
+        "image": "complex_analysis\\images\\897.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\898.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\899.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\900.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\901.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\902.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\903.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\904.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\905.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\906.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\907.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + i\\right|",
+        "image": "complex_analysis\\images\\908.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 3 i\\right|",
+        "image": "complex_analysis\\images\\909.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\910.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\911.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1",
+        "image": "complex_analysis\\images\\912.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 4 i)",
+        "image": "complex_analysis\\images\\913.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\914.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\915.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\916.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\917.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\918.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\919.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\920.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|4 + 5 i\\right|",
+        "image": "complex_analysis\\images\\921.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\922.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 5 i\\right|",
+        "image": "complex_analysis\\images\\923.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-2 + 3 i",
+        "image": "complex_analysis\\images\\924.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + i)",
+        "image": "complex_analysis\\images\\925.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 3 i\\right|",
+        "image": "complex_analysis\\images\\926.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\927.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\928.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|2 + 2 i\\right|",
+        "image": "complex_analysis\\images\\929.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 2 i\\right|",
+        "image": "complex_analysis\\images\\930.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\931.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\932.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\933.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\934.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\935.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 5 i",
+        "image": "complex_analysis\\images\\936.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\937.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\938.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-5 + 4 i",
+        "image": "complex_analysis\\images\\939.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\940.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 3 i\\right|",
+        "image": "complex_analysis\\images\\941.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{3}\\right)",
+        "image": "complex_analysis\\images\\942.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\943.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\944.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\945.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\946.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + i)",
+        "image": "complex_analysis\\images\\947.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 + 5 i",
+        "image": "complex_analysis\\images\\948.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\949.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\950.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\951.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\952.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\953.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + i\\right|",
+        "image": "complex_analysis\\images\\954.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\955.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\956.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\957.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\958.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\959.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|5 + 4 i\\right|",
+        "image": "complex_analysis\\images\\960.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\961.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\962.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-3 + 5 i",
+        "image": "complex_analysis\\images\\963.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4 i",
+        "image": "complex_analysis\\images\\964.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\965.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(5 + 4 i)",
+        "image": "complex_analysis\\images\\966.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\967.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\968.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(4 + 2 i)",
+        "image": "complex_analysis\\images\\969.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i5}",
+        "image": "complex_analysis\\images\\970.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\971.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "5 + 4 i",
+        "image": "complex_analysis\\images\\972.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\973.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 5 i\\right|",
+        "image": "complex_analysis\\images\\974.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|3 + 4 i\\right|",
+        "image": "complex_analysis\\images\\975.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + i\\right|",
+        "image": "complex_analysis\\images\\976.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "2 - 5 i",
+        "image": "complex_analysis\\images\\977.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i1}",
+        "image": "complex_analysis\\images\\978.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\979.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "5 - 3 i",
+        "image": "complex_analysis\\images\\980.png"
+    },
+    {
+        "type": "residue",
+        "expression": "\\text{Res}(f, z_0)",
+        "image": "complex_analysis\\images\\981.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "4",
+        "image": "complex_analysis\\images\\982.png"
+    },
+    {
+        "type": "modulus",
+        "expression": "\\left|1 + 5 i\\right|",
+        "image": "complex_analysis\\images\\983.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\984.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\985.png"
+    },
+    {
+        "type": "contour_integral",
+        "expression": "\\oint_C z^2 \\, dz",
+        "image": "complex_analysis\\images\\986.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "- i",
+        "image": "complex_analysis\\images\\987.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(3 + 3 i)",
+        "image": "complex_analysis\\images\\988.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(z^{2}\\right)",
+        "image": "complex_analysis\\images\\989.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i2}",
+        "image": "complex_analysis\\images\\990.png"
+    },
+    {
+        "type": "complex_number",
+        "expression": "-1 + 4 i",
+        "image": "complex_analysis\\images\\991.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 4 i)",
+        "image": "complex_analysis\\images\\992.png"
+    },
+    {
+        "type": "argument",
+        "expression": "\\arg(1 + 5 i)",
+        "image": "complex_analysis\\images\\993.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(e^{z}\\right)",
+        "image": "complex_analysis\\images\\994.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i3}",
+        "image": "complex_analysis\\images\\995.png"
+    },
+    {
+        "type": "laurent_series",
+        "expression": "\\sum_{n=-\\infty}^{\\infty} a_n (z - z_0)^n",
+        "image": "complex_analysis\\images\\996.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\997.png"
+    },
+    {
+        "type": "euler_form",
+        "expression": "e^{i4}",
+        "image": "complex_analysis\\images\\998.png"
+    },
+    {
+        "type": "derivative",
+        "expression": "\\frac{d}{dz}\\left(\\sin{\\left(z \\right)}\\right)",
+        "image": "complex_analysis\\images\\999.png"
+    }
+]

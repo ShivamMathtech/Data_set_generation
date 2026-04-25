@@ -1,0 +1,5204 @@
+[
+    {
+        "id": 0,
+        "latex": "10y^2 + 8y + 10 + \\tan(x)",
+        "image": "images/0.png",
+        "type": "mixed"
+    },
+    {
+        "id": 1,
+        "latex": "\\frac{\\cos(x)}{1x^2 + 7x + 4}",
+        "image": "images/1.png",
+        "type": "mixed"
+    },
+    {
+        "id": 2,
+        "latex": "\\ln(y) + e^{y}",
+        "image": "images/2.png",
+        "type": "mixed"
+    },
+    {
+        "id": 3,
+        "latex": "\\frac{\\cos(y)}{5y^2 + 10y + 1}",
+        "image": "images/3.png",
+        "type": "mixed"
+    },
+    {
+        "id": 5,
+        "latex": "\\sin(x) + \\ln(y)",
+        "image": "images/5.png",
+        "type": "mixed"
+    },
+    {
+        "id": 6,
+        "latex": "10x^2 + 6x + 7 + \\sin(y)",
+        "image": "images/6.png",
+        "type": "mixed"
+    },
+    {
+        "id": 7,
+        "latex": "10x^2 + 5x + 6 + \\cos(x)",
+        "image": "images/7.png",
+        "type": "mixed"
+    },
+    {
+        "id": 8,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/8.png",
+        "type": "mixed"
+    },
+    {
+        "id": 10,
+        "latex": "a_n = 5 + (n-1)6",
+        "image": "images/10.png",
+        "type": "mixed"
+    },
+    {
+        "id": 11,
+        "latex": "\\frac{\\sin(y)}{8x^2 + 3x + 9}",
+        "image": "images/11.png",
+        "type": "mixed"
+    },
+    {
+        "id": 12,
+        "latex": "9y^2 + 10y + 7 + \\cos(y)",
+        "image": "images/12.png",
+        "type": "mixed"
+    },
+    {
+        "id": 13,
+        "latex": "\\int \\cos(x) \\, dx",
+        "image": "images/13.png",
+        "type": "mixed"
+    },
+    {
+        "id": 15,
+        "latex": "2^{x} + \\ln(y)",
+        "image": "images/15.png",
+        "type": "mixed"
+    },
+    {
+        "id": 16,
+        "latex": "\\int 8y^2 + 1y + 2 \\, dx",
+        "image": "images/16.png",
+        "type": "mixed"
+    },
+    {
+        "id": 17,
+        "latex": "\\frac{d}{dx}\\left(\\sin(y)\\right)",
+        "image": "images/17.png",
+        "type": "mixed"
+    },
+    {
+        "id": 18,
+        "latex": "\\pi 9^2 + 4y^2 + 3y + 1",
+        "image": "images/18.png",
+        "type": "mixed"
+    },
+    {
+        "id": 19,
+        "latex": "\\frac{\\tan(x)}{9y^2 + 1y + 4}",
+        "image": "images/19.png",
+        "type": "mixed"
+    },
+    {
+        "id": 20,
+        "latex": "5x^2 + 1x + 4 + \\sin(y)",
+        "image": "images/20.png",
+        "type": "mixed"
+    },
+    {
+        "id": 21,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/21.png",
+        "type": "mixed"
+    },
+    {
+        "id": 22,
+        "latex": "2x^2 + 1x + 1 + \\cos(y)",
+        "image": "images/22.png",
+        "type": "mixed"
+    },
+    {
+        "id": 23,
+        "latex": "\\pi 1^2 + 5x^2 + 2x + 8",
+        "image": "images/23.png",
+        "type": "mixed"
+    },
+    {
+        "id": 28,
+        "latex": "\\frac{d}{dx}\\left(\\frac{10y^2 + 10y + 1}{7y^2 + 2y + 5}\\right)",
+        "image": "images/28.png",
+        "type": "mixed"
+    },
+    {
+        "id": 29,
+        "latex": "\\pi 1^2 + 1x^2 + 4x + 7",
+        "image": "images/29.png",
+        "type": "mixed"
+    },
+    {
+        "id": 30,
+        "latex": "5y^2 + 2y + 4 + \\cos(y)",
+        "image": "images/30.png",
+        "type": "mixed"
+    },
+    {
+        "id": 32,
+        "latex": "\\frac{d}{dy}\\left(\\tan(y)\\right)",
+        "image": "images/32.png",
+        "type": "mixed"
+    },
+    {
+        "id": 33,
+        "latex": "\\frac{\\tan(x)}{9y^2 + 10y + 5}",
+        "image": "images/33.png",
+        "type": "mixed"
+    },
+    {
+        "id": 34,
+        "latex": "5x^2 + 3x + 6 + \\sin(y)",
+        "image": "images/34.png",
+        "type": "mixed"
+    },
+    {
+        "id": 35,
+        "latex": "\\frac{d}{dy}\\left(3y^2 + 5y + 4\\right)",
+        "image": "images/35.png",
+        "type": "mixed"
+    },
+    {
+        "id": 36,
+        "latex": "7y^2 + 4y + 8 + \\cos(x)",
+        "image": "images/36.png",
+        "type": "mixed"
+    },
+    {
+        "id": 38,
+        "latex": "9x^2 + 1x + 4 + \\tan(y)",
+        "image": "images/38.png",
+        "type": "mixed"
+    },
+    {
+        "id": 39,
+        "latex": "a_n = 3 + (n-1)4",
+        "image": "images/39.png",
+        "type": "mixed"
+    },
+    {
+        "id": 40,
+        "latex": "\\pi 4^2 + 2x^2 + 4x + 10",
+        "image": "images/40.png",
+        "type": "mixed"
+    },
+    {
+        "id": 41,
+        "latex": "3y^2 + 5y + 4 + \\ln(y)",
+        "image": "images/41.png",
+        "type": "mixed"
+    },
+    {
+        "id": 42,
+        "latex": "\\frac{d}{dx}\\left(3y^2 + 3y + 5\\right)",
+        "image": "images/42.png",
+        "type": "mixed"
+    },
+    {
+        "id": 43,
+        "latex": "\\frac{d}{dx}\\left(10x^2 + 8x + 3\\right)",
+        "image": "images/43.png",
+        "type": "mixed"
+    },
+    {
+        "id": 44,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/44.png",
+        "type": "mixed"
+    },
+    {
+        "id": 46,
+        "latex": "e^{y} + 3y^2 + 3y + 2",
+        "image": "images/46.png",
+        "type": "mixed"
+    },
+    {
+        "id": 47,
+        "latex": "\\pi 9^2 + 4y^2 + 2y + 8",
+        "image": "images/47.png",
+        "type": "mixed"
+    },
+    {
+        "id": 48,
+        "latex": "\\frac{d}{dx}\\left(\\tan(x)\\right)",
+        "image": "images/48.png",
+        "type": "mixed"
+    },
+    {
+        "id": 50,
+        "latex": "10y^2 + 1y + 6 + e^{y}",
+        "image": "images/50.png",
+        "type": "mixed"
+    },
+    {
+        "id": 51,
+        "latex": "\\frac{d}{dx}\\left(\\frac{3x^2 + 9x + 1}{9x^2 + 10x + 8}\\right)",
+        "image": "images/51.png",
+        "type": "mixed"
+    },
+    {
+        "id": 52,
+        "latex": "a_n = 7 + (n-1)3",
+        "image": "images/52.png",
+        "type": "mixed"
+    },
+    {
+        "id": 55,
+        "latex": "\\pi 8^2 + 7y^2 + 4y + 9",
+        "image": "images/55.png",
+        "type": "mixed"
+    },
+    {
+        "id": 56,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/56.png",
+        "type": "mixed"
+    },
+    {
+        "id": 58,
+        "latex": "\\frac{d}{dy}\\left(\\cos(y)\\right)",
+        "image": "images/58.png",
+        "type": "mixed"
+    },
+    {
+        "id": 59,
+        "latex": "\\pi 6^2 + 7x^2 + 5x + 7",
+        "image": "images/59.png",
+        "type": "mixed"
+    },
+    {
+        "id": 60,
+        "latex": "\\pi 5^2 + 7x^2 + 1x + 3",
+        "image": "images/60.png",
+        "type": "mixed"
+    },
+    {
+        "id": 64,
+        "latex": "\\frac{\\tan(x)}{8x^2 + 10x + 4}",
+        "image": "images/64.png",
+        "type": "mixed"
+    },
+    {
+        "id": 65,
+        "latex": "\\frac{\\tan(x)}{8x^2 + 4x + 5}",
+        "image": "images/65.png",
+        "type": "mixed"
+    },
+    {
+        "id": 66,
+        "latex": "\\cos(y) + 7x^2 + 4x + 2",
+        "image": "images/66.png",
+        "type": "mixed"
+    },
+    {
+        "id": 67,
+        "latex": "\\ln(y) + 4x^2 + 5x + 2",
+        "image": "images/67.png",
+        "type": "mixed"
+    },
+    {
+        "id": 68,
+        "latex": "\\frac{\\tan(y)}{5x^2 + 8x + 3}",
+        "image": "images/68.png",
+        "type": "mixed"
+    },
+    {
+        "id": 69,
+        "latex": "a_n = 3 + (n-1)9",
+        "image": "images/69.png",
+        "type": "mixed"
+    },
+    {
+        "id": 71,
+        "latex": "\\frac{\\sin(y)}{10y^2 + 7y + 9}",
+        "image": "images/71.png",
+        "type": "mixed"
+    },
+    {
+        "id": 72,
+        "latex": "\\cos(x) + 2^{y}",
+        "image": "images/72.png",
+        "type": "mixed"
+    },
+    {
+        "id": 73,
+        "latex": "\\frac{\\sin(y)}{7y^2 + 1y + 10}",
+        "image": "images/73.png",
+        "type": "mixed"
+    },
+    {
+        "id": 74,
+        "latex": "\\frac{d}{dx}\\left(e^{y}\\right)",
+        "image": "images/74.png",
+        "type": "mixed"
+    },
+    {
+        "id": 75,
+        "latex": "\\int 4x^2 + 3x + 1 \\, dx",
+        "image": "images/75.png",
+        "type": "mixed"
+    },
+    {
+        "id": 76,
+        "latex": "e^{y} + \\ln(x)",
+        "image": "images/76.png",
+        "type": "mixed"
+    },
+    {
+        "id": 77,
+        "latex": "\\frac{d}{dy}\\left(e^{x}\\right)",
+        "image": "images/77.png",
+        "type": "mixed"
+    },
+    {
+        "id": 79,
+        "latex": "\\pi 5^2 + 7x^2 + 8x + 8",
+        "image": "images/79.png",
+        "type": "mixed"
+    },
+    {
+        "id": 80,
+        "latex": "7x^2 + 4x + 3 + \\tan(y)",
+        "image": "images/80.png",
+        "type": "mixed"
+    },
+    {
+        "id": 81,
+        "latex": "\\pi 2^2 + 9y^2 + 4y + 5",
+        "image": "images/81.png",
+        "type": "mixed"
+    },
+    {
+        "id": 82,
+        "latex": "\\pi 3^2 + 2y^2 + 2y + 10",
+        "image": "images/82.png",
+        "type": "mixed"
+    },
+    {
+        "id": 83,
+        "latex": "\\int 7y^2 + 3y + 2 \\, dx",
+        "image": "images/83.png",
+        "type": "mixed"
+    },
+    {
+        "id": 84,
+        "latex": "8x^2 + 1x + 2 + \\sin(y)",
+        "image": "images/84.png",
+        "type": "mixed"
+    },
+    {
+        "id": 85,
+        "latex": "\\frac{d}{dx}\\left(e^{y}\\right)",
+        "image": "images/85.png",
+        "type": "mixed"
+    },
+    {
+        "id": 86,
+        "latex": "\\frac{d}{dx}\\left(\\sin(x)\\right)",
+        "image": "images/86.png",
+        "type": "mixed"
+    },
+    {
+        "id": 87,
+        "latex": "10y^2 + 10y + 7 + \\sin(y)",
+        "image": "images/87.png",
+        "type": "mixed"
+    },
+    {
+        "id": 88,
+        "latex": "\\frac{\\sin(x)}{2y^2 + 8y + 8}",
+        "image": "images/88.png",
+        "type": "mixed"
+    },
+    {
+        "id": 89,
+        "latex": "\\pi 3^2 + 5x^2 + 1x + 8",
+        "image": "images/89.png",
+        "type": "mixed"
+    },
+    {
+        "id": 90,
+        "latex": "\\int e^{y} \\, dx",
+        "image": "images/90.png",
+        "type": "mixed"
+    },
+    {
+        "id": 91,
+        "latex": "\\frac{d}{dy}\\left(5y^2 + 3y + 2\\right)",
+        "image": "images/91.png",
+        "type": "mixed"
+    },
+    {
+        "id": 92,
+        "latex": "a_n = 10 + (n-1)10",
+        "image": "images/92.png",
+        "type": "mixed"
+    },
+    {
+        "id": 93,
+        "latex": "a_n = 6 + (n-1)3",
+        "image": "images/93.png",
+        "type": "mixed"
+    },
+    {
+        "id": 94,
+        "latex": "1y^2 + 2y + 3 + \\sin(y)",
+        "image": "images/94.png",
+        "type": "mixed"
+    },
+    {
+        "id": 95,
+        "latex": "2^{y} + 3y^2 + 1y + 2",
+        "image": "images/95.png",
+        "type": "mixed"
+    },
+    {
+        "id": 96,
+        "latex": "\\pi 1^2 + 7x^2 + 9x + 2",
+        "image": "images/96.png",
+        "type": "mixed"
+    },
+    {
+        "id": 97,
+        "latex": "6x^2 + 4x + 4 + \\cos(x)",
+        "image": "images/97.png",
+        "type": "mixed"
+    },
+    {
+        "id": 98,
+        "latex": "\\frac{d}{dy}\\left(\\frac{10x^2 + 4x + 9}{6y^2 + 6y + 1}\\right)",
+        "image": "images/98.png",
+        "type": "mixed"
+    },
+    {
+        "id": 99,
+        "latex": "\\int 7x^2 + 6x + 5 \\, dx",
+        "image": "images/99.png",
+        "type": "mixed"
+    },
+    {
+        "id": 100,
+        "latex": "\\frac{d}{dy}\\left(5y^2 + 8y + 1\\right)",
+        "image": "images/100.png",
+        "type": "mixed"
+    },
+    {
+        "id": 101,
+        "latex": "\\sin(y) + \\ln(x)",
+        "image": "images/101.png",
+        "type": "mixed"
+    },
+    {
+        "id": 102,
+        "latex": "\\cos(x) + e^{x}",
+        "image": "images/102.png",
+        "type": "mixed"
+    },
+    {
+        "id": 103,
+        "latex": "\\pi 2^2 + 2y^2 + 7y + 8",
+        "image": "images/103.png",
+        "type": "mixed"
+    },
+    {
+        "id": 104,
+        "latex": "8x^2 + 2x + 9 + \\tan(x)",
+        "image": "images/104.png",
+        "type": "mixed"
+    },
+    {
+        "id": 105,
+        "latex": "\\frac{d}{dx}\\left(\\frac{10x^2 + 4x + 1}{7y^2 + 6y + 8}\\right)",
+        "image": "images/105.png",
+        "type": "mixed"
+    },
+    {
+        "id": 106,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/106.png",
+        "type": "mixed"
+    },
+    {
+        "id": 107,
+        "latex": "a_n = 5 + (n-1)10",
+        "image": "images/107.png",
+        "type": "mixed"
+    },
+    {
+        "id": 108,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/108.png",
+        "type": "mixed"
+    },
+    {
+        "id": 109,
+        "latex": "\\cos(x) + \\ln(y)",
+        "image": "images/109.png",
+        "type": "mixed"
+    },
+    {
+        "id": 110,
+        "latex": "\\frac{d}{dy}\\left(\\cos(y)\\right)",
+        "image": "images/110.png",
+        "type": "mixed"
+    },
+    {
+        "id": 111,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/111.png",
+        "type": "mixed"
+    },
+    {
+        "id": 112,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/112.png",
+        "type": "mixed"
+    },
+    {
+        "id": 113,
+        "latex": "8y^2 + 1y + 7 + \\cos(x)",
+        "image": "images/113.png",
+        "type": "mixed"
+    },
+    {
+        "id": 114,
+        "latex": "a_n = 1 + (n-1)7",
+        "image": "images/114.png",
+        "type": "mixed"
+    },
+    {
+        "id": 115,
+        "latex": "8y^2 + 5y + 6 + \\cos(x)",
+        "image": "images/115.png",
+        "type": "mixed"
+    },
+    {
+        "id": 116,
+        "latex": "2^{x} + \\sin(x)",
+        "image": "images/116.png",
+        "type": "mixed"
+    },
+    {
+        "id": 117,
+        "latex": "\\frac{d}{dx}\\left(4y^2 + 2y + 5\\right)",
+        "image": "images/117.png",
+        "type": "mixed"
+    },
+    {
+        "id": 119,
+        "latex": "\\ln(y) + 2^{x}",
+        "image": "images/119.png",
+        "type": "mixed"
+    },
+    {
+        "id": 120,
+        "latex": "\\frac{d}{dy}\\left(\\frac{4y^2 + 5y + 2}{7y^2 + 5y + 4}\\right)",
+        "image": "images/120.png",
+        "type": "mixed"
+    },
+    {
+        "id": 121,
+        "latex": "7y^2 + 8y + 5 + \\sin(y)",
+        "image": "images/121.png",
+        "type": "mixed"
+    },
+    {
+        "id": 122,
+        "latex": "1x^2 + 8x + 4 + 2^{x}",
+        "image": "images/122.png",
+        "type": "mixed"
+    },
+    {
+        "id": 123,
+        "latex": "8x^2 + 6x + 2 + \\cos(x)",
+        "image": "images/123.png",
+        "type": "mixed"
+    },
+    {
+        "id": 124,
+        "latex": "\\int 6x^2 + 7x + 9 \\, dx",
+        "image": "images/124.png",
+        "type": "mixed"
+    },
+    {
+        "id": 125,
+        "latex": "\\frac{\\sin(x)}{7y^2 + 6y + 10}",
+        "image": "images/125.png",
+        "type": "mixed"
+    },
+    {
+        "id": 127,
+        "latex": "e^{x} + \\sin(y)",
+        "image": "images/127.png",
+        "type": "mixed"
+    },
+    {
+        "id": 128,
+        "latex": "\\pi 6^2 + 6x^2 + 1x + 5",
+        "image": "images/128.png",
+        "type": "mixed"
+    },
+    {
+        "id": 129,
+        "latex": "\\pi 1^2 + 3y^2 + 2y + 10",
+        "image": "images/129.png",
+        "type": "mixed"
+    },
+    {
+        "id": 130,
+        "latex": "\\pi 4^2 + 1y^2 + 3y + 2",
+        "image": "images/130.png",
+        "type": "mixed"
+    },
+    {
+        "id": 131,
+        "latex": "9y^2 + 5y + 6 + \\sin(y)",
+        "image": "images/131.png",
+        "type": "mixed"
+    },
+    {
+        "id": 132,
+        "latex": "9y^2 + 2y + 10 + \\sin(x)",
+        "image": "images/132.png",
+        "type": "mixed"
+    },
+    {
+        "id": 133,
+        "latex": "7x^2 + 10x + 8 + \\tan(x)",
+        "image": "images/133.png",
+        "type": "mixed"
+    },
+    {
+        "id": 134,
+        "latex": "\\pi 9^2 + 1y^2 + 3y + 4",
+        "image": "images/134.png",
+        "type": "mixed"
+    },
+    {
+        "id": 136,
+        "latex": "\\frac{d}{dx}\\left(\\frac{9y^2 + 3y + 7}{1x^2 + 2x + 2}\\right)",
+        "image": "images/136.png",
+        "type": "mixed"
+    },
+    {
+        "id": 137,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/137.png",
+        "type": "mixed"
+    },
+    {
+        "id": 138,
+        "latex": "6y^2 + 4y + 1 + \\cos(y)",
+        "image": "images/138.png",
+        "type": "mixed"
+    },
+    {
+        "id": 139,
+        "latex": "7y^2 + 7y + 6 + \\cos(y)",
+        "image": "images/139.png",
+        "type": "mixed"
+    },
+    {
+        "id": 140,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/140.png",
+        "type": "mixed"
+    },
+    {
+        "id": 141,
+        "latex": "\\pi 10^2 + 2y^2 + 2y + 1",
+        "image": "images/141.png",
+        "type": "mixed"
+    },
+    {
+        "id": 142,
+        "latex": "\\ln(x) + \\cos(x)",
+        "image": "images/142.png",
+        "type": "mixed"
+    },
+    {
+        "id": 143,
+        "latex": "a_n = 10 + (n-1)2",
+        "image": "images/143.png",
+        "type": "mixed"
+    },
+    {
+        "id": 144,
+        "latex": "2x^2 + 1x + 6 + \\tan(x)",
+        "image": "images/144.png",
+        "type": "mixed"
+    },
+    {
+        "id": 145,
+        "latex": "\\pi 2^2 + 10x^2 + 2x + 5",
+        "image": "images/145.png",
+        "type": "mixed"
+    },
+    {
+        "id": 146,
+        "latex": "\\pi 2^2 + 9x^2 + 3x + 7",
+        "image": "images/146.png",
+        "type": "mixed"
+    },
+    {
+        "id": 147,
+        "latex": "\\pi 2^2 + 7x^2 + 6x + 3",
+        "image": "images/147.png",
+        "type": "mixed"
+    },
+    {
+        "id": 148,
+        "latex": "a_n = 1 + (n-1)10",
+        "image": "images/148.png",
+        "type": "mixed"
+    },
+    {
+        "id": 149,
+        "latex": "2x^2 + 9x + 10 + \\sin(y)",
+        "image": "images/149.png",
+        "type": "mixed"
+    },
+    {
+        "id": 150,
+        "latex": "\\frac{\\tan(y)}{10x^2 + 1x + 6}",
+        "image": "images/150.png",
+        "type": "mixed"
+    },
+    {
+        "id": 151,
+        "latex": "10y^2 + 2y + 1 + \\tan(y)",
+        "image": "images/151.png",
+        "type": "mixed"
+    },
+    {
+        "id": 152,
+        "latex": "1x^2 + 6x + 7 + \\sin(x)",
+        "image": "images/152.png",
+        "type": "mixed"
+    },
+    {
+        "id": 153,
+        "latex": "\\int e^{y} \\, dx",
+        "image": "images/153.png",
+        "type": "mixed"
+    },
+    {
+        "id": 154,
+        "latex": "a_n = 10 + (n-1)10",
+        "image": "images/154.png",
+        "type": "mixed"
+    },
+    {
+        "id": 155,
+        "latex": "\\pi 9^2 + 6y^2 + 3y + 2",
+        "image": "images/155.png",
+        "type": "mixed"
+    },
+    {
+        "id": 156,
+        "latex": "a_n = 8 + (n-1)5",
+        "image": "images/156.png",
+        "type": "mixed"
+    },
+    {
+        "id": 157,
+        "latex": "\\frac{\\cos(x)}{1y^2 + 7y + 8}",
+        "image": "images/157.png",
+        "type": "mixed"
+    },
+    {
+        "id": 160,
+        "latex": "\\frac{d}{dy}\\left(e^{x}\\right)",
+        "image": "images/160.png",
+        "type": "mixed"
+    },
+    {
+        "id": 161,
+        "latex": "\\frac{d}{dy}\\left(7y^2 + 5y + 9\\right)",
+        "image": "images/161.png",
+        "type": "mixed"
+    },
+    {
+        "id": 162,
+        "latex": "\\tan(x) + \\ln(y)",
+        "image": "images/162.png",
+        "type": "mixed"
+    },
+    {
+        "id": 163,
+        "latex": "\\cos(y) + \\ln(x)",
+        "image": "images/163.png",
+        "type": "mixed"
+    },
+    {
+        "id": 165,
+        "latex": "1x^2 + 6x + 9 + \\tan(y)",
+        "image": "images/165.png",
+        "type": "mixed"
+    },
+    {
+        "id": 166,
+        "latex": "a_n = 6 + (n-1)1",
+        "image": "images/166.png",
+        "type": "mixed"
+    },
+    {
+        "id": 167,
+        "latex": "a_n = 5 + (n-1)3",
+        "image": "images/167.png",
+        "type": "mixed"
+    },
+    {
+        "id": 168,
+        "latex": "\\frac{\\sin(y)}{7y^2 + 1y + 10}",
+        "image": "images/168.png",
+        "type": "mixed"
+    },
+    {
+        "id": 169,
+        "latex": "\\frac{\\sin(y)}{3y^2 + 4y + 9}",
+        "image": "images/169.png",
+        "type": "mixed"
+    },
+    {
+        "id": 170,
+        "latex": "\\frac{\\sin(y)}{8x^2 + 9x + 7}",
+        "image": "images/170.png",
+        "type": "mixed"
+    },
+    {
+        "id": 171,
+        "latex": "a_n = 5 + (n-1)7",
+        "image": "images/171.png",
+        "type": "mixed"
+    },
+    {
+        "id": 172,
+        "latex": "4x^2 + 10x + 9 + \\tan(y)",
+        "image": "images/172.png",
+        "type": "mixed"
+    },
+    {
+        "id": 173,
+        "latex": "\\int 7x^2 + 5x + 2 \\, dx",
+        "image": "images/173.png",
+        "type": "mixed"
+    },
+    {
+        "id": 174,
+        "latex": "\\pi 4^2 + 10x^2 + 4x + 2",
+        "image": "images/174.png",
+        "type": "mixed"
+    },
+    {
+        "id": 175,
+        "latex": "a_n = 7 + (n-1)6",
+        "image": "images/175.png",
+        "type": "mixed"
+    },
+    {
+        "id": 176,
+        "latex": "\\pi 10^2 + 4y^2 + 1y + 8",
+        "image": "images/176.png",
+        "type": "mixed"
+    },
+    {
+        "id": 177,
+        "latex": "\\pi 3^2 + 9y^2 + 5y + 3",
+        "image": "images/177.png",
+        "type": "mixed"
+    },
+    {
+        "id": 178,
+        "latex": "\\frac{\\sin(x)}{3x^2 + 7x + 3}",
+        "image": "images/178.png",
+        "type": "mixed"
+    },
+    {
+        "id": 179,
+        "latex": "\\frac{d}{dy}\\left(2^{y}\\right)",
+        "image": "images/179.png",
+        "type": "mixed"
+    },
+    {
+        "id": 180,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/180.png",
+        "type": "mixed"
+    },
+    {
+        "id": 181,
+        "latex": "\\frac{\\sin(y)}{5y^2 + 7y + 2}",
+        "image": "images/181.png",
+        "type": "mixed"
+    },
+    {
+        "id": 182,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/182.png",
+        "type": "mixed"
+    },
+    {
+        "id": 183,
+        "latex": "\\ln(y) + 2^{y}",
+        "image": "images/183.png",
+        "type": "mixed"
+    },
+    {
+        "id": 184,
+        "latex": "\\pi 6^2 + 2x^2 + 8x + 8",
+        "image": "images/184.png",
+        "type": "mixed"
+    },
+    {
+        "id": 186,
+        "latex": "\\frac{d}{dy}\\left(\\sin(y)\\right)",
+        "image": "images/186.png",
+        "type": "mixed"
+    },
+    {
+        "id": 187,
+        "latex": "7x^2 + 9x + 9 + \\tan(x)",
+        "image": "images/187.png",
+        "type": "mixed"
+    },
+    {
+        "id": 188,
+        "latex": "\\pi 1^2 + 5x^2 + 6x + 5",
+        "image": "images/188.png",
+        "type": "mixed"
+    },
+    {
+        "id": 189,
+        "latex": "\\int \\sin(y) \\, dx",
+        "image": "images/189.png",
+        "type": "mixed"
+    },
+    {
+        "id": 190,
+        "latex": "\\ln(x) + \\tan(y)",
+        "image": "images/190.png",
+        "type": "mixed"
+    },
+    {
+        "id": 191,
+        "latex": "a_n = 1 + (n-1)3",
+        "image": "images/191.png",
+        "type": "mixed"
+    },
+    {
+        "id": 192,
+        "latex": "8x^2 + 8x + 6 + \\tan(x)",
+        "image": "images/192.png",
+        "type": "mixed"
+    },
+    {
+        "id": 193,
+        "latex": "\\frac{\\tan(y)}{9x^2 + 6x + 4}",
+        "image": "images/193.png",
+        "type": "mixed"
+    },
+    {
+        "id": 195,
+        "latex": "2^{y} + \\ln(y)",
+        "image": "images/195.png",
+        "type": "mixed"
+    },
+    {
+        "id": 196,
+        "latex": "\\frac{d}{dy}\\left(1y^2 + 2y + 10\\right)",
+        "image": "images/196.png",
+        "type": "mixed"
+    },
+    {
+        "id": 197,
+        "latex": "\\pi 2^2 + 10x^2 + 9x + 3",
+        "image": "images/197.png",
+        "type": "mixed"
+    },
+    {
+        "id": 198,
+        "latex": "\\pi 6^2 + 10y^2 + 2y + 2",
+        "image": "images/198.png",
+        "type": "mixed"
+    },
+    {
+        "id": 199,
+        "latex": "9y^2 + 9y + 2 + \\cos(y)",
+        "image": "images/199.png",
+        "type": "mixed"
+    },
+    {
+        "id": 200,
+        "latex": "\\pi 2^2 + 7y^2 + 7y + 2",
+        "image": "images/200.png",
+        "type": "mixed"
+    },
+    {
+        "id": 201,
+        "latex": "\\frac{d}{dx}\\left(\\frac{3y^2 + 2y + 8}{5y^2 + 1y + 1}\\right)",
+        "image": "images/201.png",
+        "type": "mixed"
+    },
+    {
+        "id": 202,
+        "latex": "\\cos(x) + \\ln(y)",
+        "image": "images/202.png",
+        "type": "mixed"
+    },
+    {
+        "id": 203,
+        "latex": "\\int 5y^2 + 3y + 4 \\, dx",
+        "image": "images/203.png",
+        "type": "mixed"
+    },
+    {
+        "id": 204,
+        "latex": "\\tan(x) + \\ln(y)",
+        "image": "images/204.png",
+        "type": "mixed"
+    },
+    {
+        "id": 207,
+        "latex": "\\frac{\\sin(x)}{4x^2 + 8x + 10}",
+        "image": "images/207.png",
+        "type": "mixed"
+    },
+    {
+        "id": 208,
+        "latex": "a_n = 7 + (n-1)4",
+        "image": "images/208.png",
+        "type": "mixed"
+    },
+    {
+        "id": 209,
+        "latex": "\\ln(x) + 5x^2 + 3x + 6",
+        "image": "images/209.png",
+        "type": "mixed"
+    },
+    {
+        "id": 210,
+        "latex": "\\int \\tan(y) \\, dx",
+        "image": "images/210.png",
+        "type": "mixed"
+    },
+    {
+        "id": 211,
+        "latex": "\\frac{\\sin(y)}{7y^2 + 9y + 9}",
+        "image": "images/211.png",
+        "type": "mixed"
+    },
+    {
+        "id": 212,
+        "latex": "\\frac{\\tan(x)}{9x^2 + 2x + 4}",
+        "image": "images/212.png",
+        "type": "mixed"
+    },
+    {
+        "id": 213,
+        "latex": "4y^2 + 4y + 7 + \\cos(y)",
+        "image": "images/213.png",
+        "type": "mixed"
+    },
+    {
+        "id": 214,
+        "latex": "\\int 6y^2 + 5y + 4 \\, dx",
+        "image": "images/214.png",
+        "type": "mixed"
+    },
+    {
+        "id": 215,
+        "latex": "\\frac{\\sin(y)}{1x^2 + 3x + 2}",
+        "image": "images/215.png",
+        "type": "mixed"
+    },
+    {
+        "id": 217,
+        "latex": "\\frac{\\cos(x)}{4x^2 + 6x + 8}",
+        "image": "images/217.png",
+        "type": "mixed"
+    },
+    {
+        "id": 218,
+        "latex": "\\frac{\\cos(x)}{5x^2 + 10x + 5}",
+        "image": "images/218.png",
+        "type": "mixed"
+    },
+    {
+        "id": 219,
+        "latex": "2x^2 + 8x + 8 + \\cos(x)",
+        "image": "images/219.png",
+        "type": "mixed"
+    },
+    {
+        "id": 220,
+        "latex": "\\int \\tan(y) \\, dx",
+        "image": "images/220.png",
+        "type": "mixed"
+    },
+    {
+        "id": 221,
+        "latex": "\\pi 4^2 + 10x^2 + 6x + 1",
+        "image": "images/221.png",
+        "type": "mixed"
+    },
+    {
+        "id": 222,
+        "latex": "\\frac{\\cos(x)}{10x^2 + 6x + 9}",
+        "image": "images/222.png",
+        "type": "mixed"
+    },
+    {
+        "id": 223,
+        "latex": "2y^2 + 9y + 5 + \\cos(x)",
+        "image": "images/223.png",
+        "type": "mixed"
+    },
+    {
+        "id": 224,
+        "latex": "4y^2 + 10y + 1 + \\ln(y)",
+        "image": "images/224.png",
+        "type": "mixed"
+    },
+    {
+        "id": 226,
+        "latex": "\\frac{\\sin(x)}{3y^2 + 6y + 6}",
+        "image": "images/226.png",
+        "type": "mixed"
+    },
+    {
+        "id": 228,
+        "latex": "10y^2 + 6y + 2 + \\cos(y)",
+        "image": "images/228.png",
+        "type": "mixed"
+    },
+    {
+        "id": 230,
+        "latex": "\\sin(x) + \\ln(y)",
+        "image": "images/230.png",
+        "type": "mixed"
+    },
+    {
+        "id": 231,
+        "latex": "a_n = 5 + (n-1)4",
+        "image": "images/231.png",
+        "type": "mixed"
+    },
+    {
+        "id": 232,
+        "latex": "\\int 5y^2 + 1y + 6 \\, dx",
+        "image": "images/232.png",
+        "type": "mixed"
+    },
+    {
+        "id": 233,
+        "latex": "\\frac{d}{dx}\\left(9y^2 + 3y + 7\\right)",
+        "image": "images/233.png",
+        "type": "mixed"
+    },
+    {
+        "id": 234,
+        "latex": "2y^2 + 5y + 7 + \\cos(y)",
+        "image": "images/234.png",
+        "type": "mixed"
+    },
+    {
+        "id": 235,
+        "latex": "\\frac{\\tan(y)}{2y^2 + 9y + 6}",
+        "image": "images/235.png",
+        "type": "mixed"
+    },
+    {
+        "id": 236,
+        "latex": "10y^2 + 4y + 3 + \\cos(y)",
+        "image": "images/236.png",
+        "type": "mixed"
+    },
+    {
+        "id": 237,
+        "latex": "\\frac{\\cos(x)}{8y^2 + 8y + 3}",
+        "image": "images/237.png",
+        "type": "mixed"
+    },
+    {
+        "id": 238,
+        "latex": "\\pi 5^2 + 1x^2 + 2x + 1",
+        "image": "images/238.png",
+        "type": "mixed"
+    },
+    {
+        "id": 239,
+        "latex": "\\frac{\\cos(x)}{2x^2 + 7x + 7}",
+        "image": "images/239.png",
+        "type": "mixed"
+    },
+    {
+        "id": 240,
+        "latex": "e^{y} + \\tan(y)",
+        "image": "images/240.png",
+        "type": "mixed"
+    },
+    {
+        "id": 241,
+        "latex": "\\frac{d}{dx}\\left(\\sin(y)\\right)",
+        "image": "images/241.png",
+        "type": "mixed"
+    },
+    {
+        "id": 242,
+        "latex": "\\sin(x) + 2^{x}",
+        "image": "images/242.png",
+        "type": "mixed"
+    },
+    {
+        "id": 243,
+        "latex": "\\frac{d}{dy}\\left(\\tan(y)\\right)",
+        "image": "images/243.png",
+        "type": "mixed"
+    },
+    {
+        "id": 244,
+        "latex": "\\pi 10^2 + 4x^2 + 2x + 1",
+        "image": "images/244.png",
+        "type": "mixed"
+    },
+    {
+        "id": 245,
+        "latex": "\\frac{\\tan(x)}{6x^2 + 5x + 5}",
+        "image": "images/245.png",
+        "type": "mixed"
+    },
+    {
+        "id": 246,
+        "latex": "a_n = 6 + (n-1)8",
+        "image": "images/246.png",
+        "type": "mixed"
+    },
+    {
+        "id": 247,
+        "latex": "\\frac{d}{dy}\\left(\\frac{8x^2 + 7x + 7}{2x^2 + 6x + 8}\\right)",
+        "image": "images/247.png",
+        "type": "mixed"
+    },
+    {
+        "id": 248,
+        "latex": "\\tan(y) + 2^{x}",
+        "image": "images/248.png",
+        "type": "mixed"
+    },
+    {
+        "id": 249,
+        "latex": "\\pi 2^2 + 1x^2 + 8x + 7",
+        "image": "images/249.png",
+        "type": "mixed"
+    },
+    {
+        "id": 250,
+        "latex": "\\pi 9^2 + 4y^2 + 10y + 5",
+        "image": "images/250.png",
+        "type": "mixed"
+    },
+    {
+        "id": 251,
+        "latex": "a_n = 8 + (n-1)3",
+        "image": "images/251.png",
+        "type": "mixed"
+    },
+    {
+        "id": 252,
+        "latex": "5y^2 + 7y + 9 + \\sin(x)",
+        "image": "images/252.png",
+        "type": "mixed"
+    },
+    {
+        "id": 254,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/254.png",
+        "type": "mixed"
+    },
+    {
+        "id": 255,
+        "latex": "\\sin(x) + 8x^2 + 1x + 3",
+        "image": "images/255.png",
+        "type": "mixed"
+    },
+    {
+        "id": 257,
+        "latex": "\\frac{\\cos(y)}{1x^2 + 9x + 1}",
+        "image": "images/257.png",
+        "type": "mixed"
+    },
+    {
+        "id": 258,
+        "latex": "\\ln(x) + \\sin(x)",
+        "image": "images/258.png",
+        "type": "mixed"
+    },
+    {
+        "id": 259,
+        "latex": "\\pi 3^2 + 2y^2 + 5y + 3",
+        "image": "images/259.png",
+        "type": "mixed"
+    },
+    {
+        "id": 261,
+        "latex": "9x^2 + 2x + 7 + \\ln(y)",
+        "image": "images/261.png",
+        "type": "mixed"
+    },
+    {
+        "id": 262,
+        "latex": "7y^2 + 8y + 5 + \\cos(x)",
+        "image": "images/262.png",
+        "type": "mixed"
+    },
+    {
+        "id": 263,
+        "latex": "\\pi 10^2 + 3y^2 + 6y + 10",
+        "image": "images/263.png",
+        "type": "mixed"
+    },
+    {
+        "id": 264,
+        "latex": "a_n = 3 + (n-1)2",
+        "image": "images/264.png",
+        "type": "mixed"
+    },
+    {
+        "id": 265,
+        "latex": "\\frac{\\cos(y)}{10y^2 + 8y + 8}",
+        "image": "images/265.png",
+        "type": "mixed"
+    },
+    {
+        "id": 266,
+        "latex": "9y^2 + 5y + 2 + \\sin(y)",
+        "image": "images/266.png",
+        "type": "mixed"
+    },
+    {
+        "id": 267,
+        "latex": "\\pi 9^2 + 9y^2 + 5y + 6",
+        "image": "images/267.png",
+        "type": "mixed"
+    },
+    {
+        "id": 268,
+        "latex": "\\pi 7^2 + 5x^2 + 4x + 8",
+        "image": "images/268.png",
+        "type": "mixed"
+    },
+    {
+        "id": 269,
+        "latex": "\\frac{\\sin(y)}{9y^2 + 7y + 9}",
+        "image": "images/269.png",
+        "type": "mixed"
+    },
+    {
+        "id": 270,
+        "latex": "\\frac{d}{dy}\\left(\\tan(y)\\right)",
+        "image": "images/270.png",
+        "type": "mixed"
+    },
+    {
+        "id": 271,
+        "latex": "\\frac{\\tan(x)}{3y^2 + 1y + 3}",
+        "image": "images/271.png",
+        "type": "mixed"
+    },
+    {
+        "id": 272,
+        "latex": "\\int \\cos(x) \\, dx",
+        "image": "images/272.png",
+        "type": "mixed"
+    },
+    {
+        "id": 273,
+        "latex": "\\frac{\\tan(x)}{2y^2 + 5y + 6}",
+        "image": "images/273.png",
+        "type": "mixed"
+    },
+    {
+        "id": 274,
+        "latex": "a_n = 10 + (n-1)6",
+        "image": "images/274.png",
+        "type": "mixed"
+    },
+    {
+        "id": 275,
+        "latex": "e^{y} + \\tan(x)",
+        "image": "images/275.png",
+        "type": "mixed"
+    },
+    {
+        "id": 276,
+        "latex": "a_n = 3 + (n-1)7",
+        "image": "images/276.png",
+        "type": "mixed"
+    },
+    {
+        "id": 277,
+        "latex": "\\frac{\\tan(y)}{5x^2 + 6x + 1}",
+        "image": "images/277.png",
+        "type": "mixed"
+    },
+    {
+        "id": 278,
+        "latex": "\\frac{d}{dx}\\left(\\cos(y)\\right)",
+        "image": "images/278.png",
+        "type": "mixed"
+    },
+    {
+        "id": 279,
+        "latex": "\\pi 3^2 + 6y^2 + 6y + 8",
+        "image": "images/279.png",
+        "type": "mixed"
+    },
+    {
+        "id": 280,
+        "latex": "\\frac{d}{dx}\\left(\\frac{4y^2 + 8y + 9}{7x^2 + 7x + 9}\\right)",
+        "image": "images/280.png",
+        "type": "mixed"
+    },
+    {
+        "id": 281,
+        "latex": "6x^2 + 8x + 10 + \\tan(y)",
+        "image": "images/281.png",
+        "type": "mixed"
+    },
+    {
+        "id": 283,
+        "latex": "\\pi 5^2 + 2x^2 + 6x + 5",
+        "image": "images/283.png",
+        "type": "mixed"
+    },
+    {
+        "id": 284,
+        "latex": "7y^2 + 1y + 8 + \\cos(y)",
+        "image": "images/284.png",
+        "type": "mixed"
+    },
+    {
+        "id": 285,
+        "latex": "\\frac{\\sin(y)}{2x^2 + 2x + 1}",
+        "image": "images/285.png",
+        "type": "mixed"
+    },
+    {
+        "id": 286,
+        "latex": "\\frac{\\tan(y)}{6x^2 + 2x + 3}",
+        "image": "images/286.png",
+        "type": "mixed"
+    },
+    {
+        "id": 287,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/287.png",
+        "type": "mixed"
+    },
+    {
+        "id": 288,
+        "latex": "6y^2 + 1y + 4 + \\sin(x)",
+        "image": "images/288.png",
+        "type": "mixed"
+    },
+    {
+        "id": 289,
+        "latex": "a_n = 4 + (n-1)1",
+        "image": "images/289.png",
+        "type": "mixed"
+    },
+    {
+        "id": 290,
+        "latex": "\\pi 7^2 + 3x^2 + 8x + 8",
+        "image": "images/290.png",
+        "type": "mixed"
+    },
+    {
+        "id": 291,
+        "latex": "a_n = 2 + (n-1)2",
+        "image": "images/291.png",
+        "type": "mixed"
+    },
+    {
+        "id": 292,
+        "latex": "\\frac{d}{dx}\\left(e^{y}\\right)",
+        "image": "images/292.png",
+        "type": "mixed"
+    },
+    {
+        "id": 293,
+        "latex": "9y^2 + 6y + 10 + \\cos(x)",
+        "image": "images/293.png",
+        "type": "mixed"
+    },
+    {
+        "id": 294,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/294.png",
+        "type": "mixed"
+    },
+    {
+        "id": 295,
+        "latex": "a_n = 5 + (n-1)2",
+        "image": "images/295.png",
+        "type": "mixed"
+    },
+    {
+        "id": 296,
+        "latex": "\\pi 10^2 + 9y^2 + 8y + 6",
+        "image": "images/296.png",
+        "type": "mixed"
+    },
+    {
+        "id": 298,
+        "latex": "e^{y} + 4y^2 + 6y + 6",
+        "image": "images/298.png",
+        "type": "mixed"
+    },
+    {
+        "id": 299,
+        "latex": "\\int 10y^2 + 10y + 2 \\, dx",
+        "image": "images/299.png",
+        "type": "mixed"
+    },
+    {
+        "id": 300,
+        "latex": "\\frac{d}{dx}\\left(10y^2 + 3y + 2\\right)",
+        "image": "images/300.png",
+        "type": "mixed"
+    },
+    {
+        "id": 301,
+        "latex": "\\int \\sin(y) \\, dx",
+        "image": "images/301.png",
+        "type": "mixed"
+    },
+    {
+        "id": 302,
+        "latex": "\\ln(x) + 3x^2 + 1x + 10",
+        "image": "images/302.png",
+        "type": "mixed"
+    },
+    {
+        "id": 303,
+        "latex": "\\sin(y) + e^{x}",
+        "image": "images/303.png",
+        "type": "mixed"
+    },
+    {
+        "id": 304,
+        "latex": "3x^2 + 8x + 2 + \\sin(x)",
+        "image": "images/304.png",
+        "type": "mixed"
+    },
+    {
+        "id": 305,
+        "latex": "\\pi 1^2 + 7y^2 + 2y + 10",
+        "image": "images/305.png",
+        "type": "mixed"
+    },
+    {
+        "id": 306,
+        "latex": "\\pi 4^2 + 3x^2 + 1x + 1",
+        "image": "images/306.png",
+        "type": "mixed"
+    },
+    {
+        "id": 308,
+        "latex": "4x^2 + 4x + 1 + \\tan(x)",
+        "image": "images/308.png",
+        "type": "mixed"
+    },
+    {
+        "id": 309,
+        "latex": "\\int \\sin(y) \\, dx",
+        "image": "images/309.png",
+        "type": "mixed"
+    },
+    {
+        "id": 311,
+        "latex": "\\frac{\\tan(y)}{6x^2 + 1x + 2}",
+        "image": "images/311.png",
+        "type": "mixed"
+    },
+    {
+        "id": 312,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/312.png",
+        "type": "mixed"
+    },
+    {
+        "id": 313,
+        "latex": "1y^2 + 2y + 5 + \\tan(x)",
+        "image": "images/313.png",
+        "type": "mixed"
+    },
+    {
+        "id": 314,
+        "latex": "\\pi 1^2 + 8x^2 + 7x + 9",
+        "image": "images/314.png",
+        "type": "mixed"
+    },
+    {
+        "id": 315,
+        "latex": "\\pi 3^2 + 1y^2 + 9y + 7",
+        "image": "images/315.png",
+        "type": "mixed"
+    },
+    {
+        "id": 316,
+        "latex": "\\frac{d}{dy}\\left(\\cos(x)\\right)",
+        "image": "images/316.png",
+        "type": "mixed"
+    },
+    {
+        "id": 317,
+        "latex": "a_n = 4 + (n-1)2",
+        "image": "images/317.png",
+        "type": "mixed"
+    },
+    {
+        "id": 318,
+        "latex": "2y^2 + 4y + 5 + 2^{x}",
+        "image": "images/318.png",
+        "type": "mixed"
+    },
+    {
+        "id": 320,
+        "latex": "\\frac{\\cos(x)}{4y^2 + 10y + 2}",
+        "image": "images/320.png",
+        "type": "mixed"
+    },
+    {
+        "id": 321,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/321.png",
+        "type": "mixed"
+    },
+    {
+        "id": 322,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/322.png",
+        "type": "mixed"
+    },
+    {
+        "id": 323,
+        "latex": "8x^2 + 8x + 1 + \\tan(x)",
+        "image": "images/323.png",
+        "type": "mixed"
+    },
+    {
+        "id": 324,
+        "latex": "\\frac{\\sin(x)}{2y^2 + 10y + 4}",
+        "image": "images/324.png",
+        "type": "mixed"
+    },
+    {
+        "id": 325,
+        "latex": "\\pi 1^2 + 5y^2 + 6y + 1",
+        "image": "images/325.png",
+        "type": "mixed"
+    },
+    {
+        "id": 326,
+        "latex": "\\pi 4^2 + 9x^2 + 5x + 2",
+        "image": "images/326.png",
+        "type": "mixed"
+    },
+    {
+        "id": 327,
+        "latex": "\\frac{d}{dy}\\left(\\tan(y)\\right)",
+        "image": "images/327.png",
+        "type": "mixed"
+    },
+    {
+        "id": 328,
+        "latex": "\\frac{d}{dx}\\left(1y^2 + 6y + 4\\right)",
+        "image": "images/328.png",
+        "type": "mixed"
+    },
+    {
+        "id": 329,
+        "latex": "a_n = 3 + (n-1)1",
+        "image": "images/329.png",
+        "type": "mixed"
+    },
+    {
+        "id": 330,
+        "latex": "\\int 7x^2 + 10x + 4 \\, dx",
+        "image": "images/330.png",
+        "type": "mixed"
+    },
+    {
+        "id": 331,
+        "latex": "\\frac{d}{dy}\\left(\\frac{3y^2 + 2y + 7}{7y^2 + 8y + 7}\\right)",
+        "image": "images/331.png",
+        "type": "mixed"
+    },
+    {
+        "id": 332,
+        "latex": "\\pi 4^2 + 2y^2 + 4y + 3",
+        "image": "images/332.png",
+        "type": "mixed"
+    },
+    {
+        "id": 333,
+        "latex": "a_n = 3 + (n-1)1",
+        "image": "images/333.png",
+        "type": "mixed"
+    },
+    {
+        "id": 334,
+        "latex": "\\frac{\\tan(x)}{1y^2 + 1y + 9}",
+        "image": "images/334.png",
+        "type": "mixed"
+    },
+    {
+        "id": 335,
+        "latex": "\\frac{\\sin(x)}{2x^2 + 9x + 4}",
+        "image": "images/335.png",
+        "type": "mixed"
+    },
+    {
+        "id": 336,
+        "latex": "\\frac{d}{dy}\\left(2x^2 + 1x + 7\\right)",
+        "image": "images/336.png",
+        "type": "mixed"
+    },
+    {
+        "id": 337,
+        "latex": "a_n = 5 + (n-1)9",
+        "image": "images/337.png",
+        "type": "mixed"
+    },
+    {
+        "id": 338,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/338.png",
+        "type": "mixed"
+    },
+    {
+        "id": 339,
+        "latex": "a_n = 4 + (n-1)5",
+        "image": "images/339.png",
+        "type": "mixed"
+    },
+    {
+        "id": 340,
+        "latex": "\\pi 7^2 + 1x^2 + 4x + 10",
+        "image": "images/340.png",
+        "type": "mixed"
+    },
+    {
+        "id": 341,
+        "latex": "1y^2 + 3y + 7 + \\tan(y)",
+        "image": "images/341.png",
+        "type": "mixed"
+    },
+    {
+        "id": 343,
+        "latex": "\\frac{d}{dy}\\left(\\frac{2x^2 + 7x + 2}{8y^2 + 3y + 2}\\right)",
+        "image": "images/343.png",
+        "type": "mixed"
+    },
+    {
+        "id": 344,
+        "latex": "1y^2 + 6y + 7 + \\sin(x)",
+        "image": "images/344.png",
+        "type": "mixed"
+    },
+    {
+        "id": 345,
+        "latex": "a_n = 1 + (n-1)5",
+        "image": "images/345.png",
+        "type": "mixed"
+    },
+    {
+        "id": 346,
+        "latex": "\\frac{\\cos(x)}{6y^2 + 3y + 4}",
+        "image": "images/346.png",
+        "type": "mixed"
+    },
+    {
+        "id": 347,
+        "latex": "\\frac{\\cos(x)}{8y^2 + 4y + 7}",
+        "image": "images/347.png",
+        "type": "mixed"
+    },
+    {
+        "id": 348,
+        "latex": "2^{x} + \\ln(x)",
+        "image": "images/348.png",
+        "type": "mixed"
+    },
+    {
+        "id": 349,
+        "latex": "\\frac{\\sin(y)}{9x^2 + 7x + 4}",
+        "image": "images/349.png",
+        "type": "mixed"
+    },
+    {
+        "id": 350,
+        "latex": "\\int e^{y} \\, dx",
+        "image": "images/350.png",
+        "type": "mixed"
+    },
+    {
+        "id": 351,
+        "latex": "9x^2 + 5x + 6 + \\tan(x)",
+        "image": "images/351.png",
+        "type": "mixed"
+    },
+    {
+        "id": 352,
+        "latex": "\\frac{d}{dx}\\left(e^{y}\\right)",
+        "image": "images/352.png",
+        "type": "mixed"
+    },
+    {
+        "id": 353,
+        "latex": "6x^2 + 10x + 1 + \\tan(y)",
+        "image": "images/353.png",
+        "type": "mixed"
+    },
+    {
+        "id": 354,
+        "latex": "\\int \\cos(y) \\, dx",
+        "image": "images/354.png",
+        "type": "mixed"
+    },
+    {
+        "id": 355,
+        "latex": "9x^2 + 1x + 3 + \\sin(x)",
+        "image": "images/355.png",
+        "type": "mixed"
+    },
+    {
+        "id": 356,
+        "latex": "3y^2 + 4y + 9 + \\cos(x)",
+        "image": "images/356.png",
+        "type": "mixed"
+    },
+    {
+        "id": 357,
+        "latex": "a_n = 4 + (n-1)4",
+        "image": "images/357.png",
+        "type": "mixed"
+    },
+    {
+        "id": 358,
+        "latex": "\\int 2x^2 + 8x + 2 \\, dx",
+        "image": "images/358.png",
+        "type": "mixed"
+    },
+    {
+        "id": 360,
+        "latex": "a_n = 7 + (n-1)4",
+        "image": "images/360.png",
+        "type": "mixed"
+    },
+    {
+        "id": 361,
+        "latex": "\\pi 6^2 + 6x^2 + 7x + 1",
+        "image": "images/361.png",
+        "type": "mixed"
+    },
+    {
+        "id": 362,
+        "latex": "a_n = 8 + (n-1)2",
+        "image": "images/362.png",
+        "type": "mixed"
+    },
+    {
+        "id": 363,
+        "latex": "\\frac{d}{dy}\\left(8y^2 + 3y + 7\\right)",
+        "image": "images/363.png",
+        "type": "mixed"
+    },
+    {
+        "id": 364,
+        "latex": "\\int 2x^2 + 8x + 2 \\, dx",
+        "image": "images/364.png",
+        "type": "mixed"
+    },
+    {
+        "id": 365,
+        "latex": "\\ln(y) + e^{y}",
+        "image": "images/365.png",
+        "type": "mixed"
+    },
+    {
+        "id": 366,
+        "latex": "8y^2 + 1y + 1 + \\tan(y)",
+        "image": "images/366.png",
+        "type": "mixed"
+    },
+    {
+        "id": 367,
+        "latex": "4x^2 + 8x + 5 + \\cos(y)",
+        "image": "images/367.png",
+        "type": "mixed"
+    },
+    {
+        "id": 368,
+        "latex": "\\frac{\\sin(y)}{5y^2 + 2y + 2}",
+        "image": "images/368.png",
+        "type": "mixed"
+    },
+    {
+        "id": 370,
+        "latex": "1y^2 + 8y + 6 + \\cos(y)",
+        "image": "images/370.png",
+        "type": "mixed"
+    },
+    {
+        "id": 371,
+        "latex": "a_n = 1 + (n-1)5",
+        "image": "images/371.png",
+        "type": "mixed"
+    },
+    {
+        "id": 372,
+        "latex": "\\frac{d}{dy}\\left(\\frac{10y^2 + 7y + 10}{7x^2 + 6x + 6}\\right)",
+        "image": "images/372.png",
+        "type": "mixed"
+    },
+    {
+        "id": 373,
+        "latex": "e^{x} + \\ln(x)",
+        "image": "images/373.png",
+        "type": "mixed"
+    },
+    {
+        "id": 374,
+        "latex": "\\frac{\\cos(y)}{2y^2 + 6y + 4}",
+        "image": "images/374.png",
+        "type": "mixed"
+    },
+    {
+        "id": 375,
+        "latex": "\\tan(x) + 6x^2 + 10x + 3",
+        "image": "images/375.png",
+        "type": "mixed"
+    },
+    {
+        "id": 377,
+        "latex": "\\ln(x) + \\cos(x)",
+        "image": "images/377.png",
+        "type": "mixed"
+    },
+    {
+        "id": 378,
+        "latex": "\\pi 5^2 + 4y^2 + 9y + 3",
+        "image": "images/378.png",
+        "type": "mixed"
+    },
+    {
+        "id": 379,
+        "latex": "\\pi 3^2 + 10x^2 + 7x + 7",
+        "image": "images/379.png",
+        "type": "mixed"
+    },
+    {
+        "id": 381,
+        "latex": "\\pi 2^2 + 10y^2 + 2y + 3",
+        "image": "images/381.png",
+        "type": "mixed"
+    },
+    {
+        "id": 382,
+        "latex": "e^{x} + \\tan(y)",
+        "image": "images/382.png",
+        "type": "mixed"
+    },
+    {
+        "id": 383,
+        "latex": "\\frac{\\tan(y)}{5y^2 + 7y + 2}",
+        "image": "images/383.png",
+        "type": "mixed"
+    },
+    {
+        "id": 384,
+        "latex": "\\frac{\\tan(x)}{5x^2 + 4x + 6}",
+        "image": "images/384.png",
+        "type": "mixed"
+    },
+    {
+        "id": 385,
+        "latex": "7x^2 + 5x + 1 + \\tan(y)",
+        "image": "images/385.png",
+        "type": "mixed"
+    },
+    {
+        "id": 386,
+        "latex": "e^{y} + 3y^2 + 9y + 10",
+        "image": "images/386.png",
+        "type": "mixed"
+    },
+    {
+        "id": 388,
+        "latex": "\\frac{\\tan(x)}{5y^2 + 6y + 9}",
+        "image": "images/388.png",
+        "type": "mixed"
+    },
+    {
+        "id": 390,
+        "latex": "\\frac{\\cos(x)}{4x^2 + 6x + 7}",
+        "image": "images/390.png",
+        "type": "mixed"
+    },
+    {
+        "id": 391,
+        "latex": "5x^2 + 6x + 4 + \\tan(y)",
+        "image": "images/391.png",
+        "type": "mixed"
+    },
+    {
+        "id": 392,
+        "latex": "\\frac{d}{dy}\\left(2x^2 + 9x + 10\\right)",
+        "image": "images/392.png",
+        "type": "mixed"
+    },
+    {
+        "id": 394,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/394.png",
+        "type": "mixed"
+    },
+    {
+        "id": 395,
+        "latex": "2x^2 + 7x + 5 + \\tan(y)",
+        "image": "images/395.png",
+        "type": "mixed"
+    },
+    {
+        "id": 396,
+        "latex": "\\frac{d}{dy}\\left(2^{y}\\right)",
+        "image": "images/396.png",
+        "type": "mixed"
+    },
+    {
+        "id": 397,
+        "latex": "\\frac{\\sin(x)}{8x^2 + 5x + 10}",
+        "image": "images/397.png",
+        "type": "mixed"
+    },
+    {
+        "id": 399,
+        "latex": "\\sin(y) + 2^{y}",
+        "image": "images/399.png",
+        "type": "mixed"
+    },
+    {
+        "id": 400,
+        "latex": "\\int e^{y} \\, dx",
+        "image": "images/400.png",
+        "type": "mixed"
+    },
+    {
+        "id": 401,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/401.png",
+        "type": "mixed"
+    },
+    {
+        "id": 402,
+        "latex": "10y^2 + 3y + 10 + \\cos(x)",
+        "image": "images/402.png",
+        "type": "mixed"
+    },
+    {
+        "id": 403,
+        "latex": "\\frac{\\cos(x)}{4x^2 + 7x + 10}",
+        "image": "images/403.png",
+        "type": "mixed"
+    },
+    {
+        "id": 404,
+        "latex": "a_n = 6 + (n-1)10",
+        "image": "images/404.png",
+        "type": "mixed"
+    },
+    {
+        "id": 405,
+        "latex": "\\int 8y^2 + 9y + 9 \\, dx",
+        "image": "images/405.png",
+        "type": "mixed"
+    },
+    {
+        "id": 406,
+        "latex": "a_n = 7 + (n-1)4",
+        "image": "images/406.png",
+        "type": "mixed"
+    },
+    {
+        "id": 407,
+        "latex": "\\frac{d}{dy}\\left(6y^2 + 7y + 9\\right)",
+        "image": "images/407.png",
+        "type": "mixed"
+    },
+    {
+        "id": 408,
+        "latex": "\\pi 9^2 + 4x^2 + 10x + 4",
+        "image": "images/408.png",
+        "type": "mixed"
+    },
+    {
+        "id": 409,
+        "latex": "a_n = 3 + (n-1)4",
+        "image": "images/409.png",
+        "type": "mixed"
+    },
+    {
+        "id": 412,
+        "latex": "\\frac{\\sin(x)}{4x^2 + 7x + 7}",
+        "image": "images/412.png",
+        "type": "mixed"
+    },
+    {
+        "id": 414,
+        "latex": "\\pi 2^2 + 6x^2 + 4x + 3",
+        "image": "images/414.png",
+        "type": "mixed"
+    },
+    {
+        "id": 416,
+        "latex": "3y^2 + 9y + 3 + \\cos(y)",
+        "image": "images/416.png",
+        "type": "mixed"
+    },
+    {
+        "id": 417,
+        "latex": "\\frac{d}{dx}\\left(\\tan(y)\\right)",
+        "image": "images/417.png",
+        "type": "mixed"
+    },
+    {
+        "id": 418,
+        "latex": "4y^2 + 8y + 3 + \\tan(x)",
+        "image": "images/418.png",
+        "type": "mixed"
+    },
+    {
+        "id": 419,
+        "latex": "\\frac{d}{dy}\\left(\\sin(y)\\right)",
+        "image": "images/419.png",
+        "type": "mixed"
+    },
+    {
+        "id": 420,
+        "latex": "\\frac{\\tan(y)}{4y^2 + 5y + 8}",
+        "image": "images/420.png",
+        "type": "mixed"
+    },
+    {
+        "id": 421,
+        "latex": "a_n = 6 + (n-1)10",
+        "image": "images/421.png",
+        "type": "mixed"
+    },
+    {
+        "id": 422,
+        "latex": "\\pi 8^2 + 3y^2 + 6y + 3",
+        "image": "images/422.png",
+        "type": "mixed"
+    },
+    {
+        "id": 423,
+        "latex": "6y^2 + 1y + 1 + \\cos(y)",
+        "image": "images/423.png",
+        "type": "mixed"
+    },
+    {
+        "id": 424,
+        "latex": "a_n = 1 + (n-1)2",
+        "image": "images/424.png",
+        "type": "mixed"
+    },
+    {
+        "id": 425,
+        "latex": "\\pi 5^2 + 3x^2 + 7x + 3",
+        "image": "images/425.png",
+        "type": "mixed"
+    },
+    {
+        "id": 426,
+        "latex": "\\frac{d}{dy}\\left(2^{x}\\right)",
+        "image": "images/426.png",
+        "type": "mixed"
+    },
+    {
+        "id": 427,
+        "latex": "10y^2 + 7y + 8 + \\ln(x)",
+        "image": "images/427.png",
+        "type": "mixed"
+    },
+    {
+        "id": 428,
+        "latex": "\\frac{d}{dx}\\left(10y^2 + 6y + 8\\right)",
+        "image": "images/428.png",
+        "type": "mixed"
+    },
+    {
+        "id": 429,
+        "latex": "\\pi 1^2 + 5y^2 + 6y + 9",
+        "image": "images/429.png",
+        "type": "mixed"
+    },
+    {
+        "id": 430,
+        "latex": "\\int \\cos(y) \\, dx",
+        "image": "images/430.png",
+        "type": "mixed"
+    },
+    {
+        "id": 431,
+        "latex": "1x^2 + 2x + 9 + \\ln(x)",
+        "image": "images/431.png",
+        "type": "mixed"
+    },
+    {
+        "id": 432,
+        "latex": "\\frac{d}{dy}\\left(\\sin(x)\\right)",
+        "image": "images/432.png",
+        "type": "mixed"
+    },
+    {
+        "id": 433,
+        "latex": "a_n = 4 + (n-1)1",
+        "image": "images/433.png",
+        "type": "mixed"
+    },
+    {
+        "id": 435,
+        "latex": "9y^2 + 10y + 9 + \\tan(y)",
+        "image": "images/435.png",
+        "type": "mixed"
+    },
+    {
+        "id": 436,
+        "latex": "\\frac{d}{dy}\\left(\\sin(x)\\right)",
+        "image": "images/436.png",
+        "type": "mixed"
+    },
+    {
+        "id": 437,
+        "latex": "7x^2 + 5x + 8 + \\ln(y)",
+        "image": "images/437.png",
+        "type": "mixed"
+    },
+    {
+        "id": 438,
+        "latex": "5y^2 + 4y + 7 + \\tan(y)",
+        "image": "images/438.png",
+        "type": "mixed"
+    },
+    {
+        "id": 439,
+        "latex": "\\frac{\\sin(x)}{6x^2 + 5x + 6}",
+        "image": "images/439.png",
+        "type": "mixed"
+    },
+    {
+        "id": 440,
+        "latex": "\\int 8y^2 + 6y + 7 \\, dx",
+        "image": "images/440.png",
+        "type": "mixed"
+    },
+    {
+        "id": 441,
+        "latex": "\\pi 2^2 + 6y^2 + 3y + 9",
+        "image": "images/441.png",
+        "type": "mixed"
+    },
+    {
+        "id": 442,
+        "latex": "10x^2 + 3x + 1 + \\cos(y)",
+        "image": "images/442.png",
+        "type": "mixed"
+    },
+    {
+        "id": 443,
+        "latex": "\\ln(y) + \\cos(y)",
+        "image": "images/443.png",
+        "type": "mixed"
+    },
+    {
+        "id": 444,
+        "latex": "\\pi 6^2 + 4x^2 + 9x + 8",
+        "image": "images/444.png",
+        "type": "mixed"
+    },
+    {
+        "id": 445,
+        "latex": "7x^2 + 5x + 1 + \\sin(x)",
+        "image": "images/445.png",
+        "type": "mixed"
+    },
+    {
+        "id": 447,
+        "latex": "3x^2 + 8x + 6 + \\sin(y)",
+        "image": "images/447.png",
+        "type": "mixed"
+    },
+    {
+        "id": 448,
+        "latex": "a_n = 3 + (n-1)10",
+        "image": "images/448.png",
+        "type": "mixed"
+    },
+    {
+        "id": 449,
+        "latex": "\\sin(x) + e^{x}",
+        "image": "images/449.png",
+        "type": "mixed"
+    },
+    {
+        "id": 450,
+        "latex": "\\int 1x^2 + 2x + 8 \\, dx",
+        "image": "images/450.png",
+        "type": "mixed"
+    },
+    {
+        "id": 452,
+        "latex": "a_n = 6 + (n-1)6",
+        "image": "images/452.png",
+        "type": "mixed"
+    },
+    {
+        "id": 453,
+        "latex": "5y^2 + 5y + 7 + \\tan(y)",
+        "image": "images/453.png",
+        "type": "mixed"
+    },
+    {
+        "id": 454,
+        "latex": "\\int 6y^2 + 7y + 8 \\, dx",
+        "image": "images/454.png",
+        "type": "mixed"
+    },
+    {
+        "id": 456,
+        "latex": "\\frac{\\cos(x)}{1x^2 + 2x + 2}",
+        "image": "images/456.png",
+        "type": "mixed"
+    },
+    {
+        "id": 458,
+        "latex": "5x^2 + 2x + 4 + \\tan(x)",
+        "image": "images/458.png",
+        "type": "mixed"
+    },
+    {
+        "id": 459,
+        "latex": "\\int 3x^2 + 2x + 10 \\, dx",
+        "image": "images/459.png",
+        "type": "mixed"
+    },
+    {
+        "id": 460,
+        "latex": "\\frac{d}{dy}\\left(2^{y}\\right)",
+        "image": "images/460.png",
+        "type": "mixed"
+    },
+    {
+        "id": 462,
+        "latex": "\\pi 9^2 + 9x^2 + 9x + 10",
+        "image": "images/462.png",
+        "type": "mixed"
+    },
+    {
+        "id": 463,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/463.png",
+        "type": "mixed"
+    },
+    {
+        "id": 464,
+        "latex": "9x^2 + 10x + 4 + \\ln(y)",
+        "image": "images/464.png",
+        "type": "mixed"
+    },
+    {
+        "id": 465,
+        "latex": "\\frac{d}{dy}\\left(\\frac{3y^2 + 7y + 7}{2x^2 + 10x + 8}\\right)",
+        "image": "images/465.png",
+        "type": "mixed"
+    },
+    {
+        "id": 466,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/466.png",
+        "type": "mixed"
+    },
+    {
+        "id": 468,
+        "latex": "\\pi 4^2 + 2x^2 + 6x + 7",
+        "image": "images/468.png",
+        "type": "mixed"
+    },
+    {
+        "id": 469,
+        "latex": "\\frac{\\tan(y)}{1x^2 + 10x + 6}",
+        "image": "images/469.png",
+        "type": "mixed"
+    },
+    {
+        "id": 470,
+        "latex": "a_n = 7 + (n-1)2",
+        "image": "images/470.png",
+        "type": "mixed"
+    },
+    {
+        "id": 471,
+        "latex": "\\frac{d}{dx}\\left(\\cos(x)\\right)",
+        "image": "images/471.png",
+        "type": "mixed"
+    },
+    {
+        "id": 472,
+        "latex": "\\frac{\\tan(y)}{9x^2 + 6x + 2}",
+        "image": "images/472.png",
+        "type": "mixed"
+    },
+    {
+        "id": 473,
+        "latex": "\\frac{\\tan(x)}{1y^2 + 2y + 1}",
+        "image": "images/473.png",
+        "type": "mixed"
+    },
+    {
+        "id": 474,
+        "latex": "\\frac{d}{dx}\\left(\\sin(x)\\right)",
+        "image": "images/474.png",
+        "type": "mixed"
+    },
+    {
+        "id": 475,
+        "latex": "\\sin(x) + \\ln(y)",
+        "image": "images/475.png",
+        "type": "mixed"
+    },
+    {
+        "id": 476,
+        "latex": "a_n = 8 + (n-1)5",
+        "image": "images/476.png",
+        "type": "mixed"
+    },
+    {
+        "id": 477,
+        "latex": "\\frac{\\sin(x)}{2y^2 + 9y + 1}",
+        "image": "images/477.png",
+        "type": "mixed"
+    },
+    {
+        "id": 478,
+        "latex": "\\pi 4^2 + 1x^2 + 5x + 6",
+        "image": "images/478.png",
+        "type": "mixed"
+    },
+    {
+        "id": 479,
+        "latex": "\\frac{\\tan(y)}{6y^2 + 1y + 7}",
+        "image": "images/479.png",
+        "type": "mixed"
+    },
+    {
+        "id": 480,
+        "latex": "a_n = 4 + (n-1)6",
+        "image": "images/480.png",
+        "type": "mixed"
+    },
+    {
+        "id": 483,
+        "latex": "1x^2 + 10x + 1 + \\sin(y)",
+        "image": "images/483.png",
+        "type": "mixed"
+    },
+    {
+        "id": 484,
+        "latex": "a_n = 4 + (n-1)5",
+        "image": "images/484.png",
+        "type": "mixed"
+    },
+    {
+        "id": 485,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/485.png",
+        "type": "mixed"
+    },
+    {
+        "id": 487,
+        "latex": "10x^2 + 8x + 9 + \\tan(x)",
+        "image": "images/487.png",
+        "type": "mixed"
+    },
+    {
+        "id": 488,
+        "latex": "5x^2 + 3x + 8 + \\tan(y)",
+        "image": "images/488.png",
+        "type": "mixed"
+    },
+    {
+        "id": 490,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/490.png",
+        "type": "mixed"
+    },
+    {
+        "id": 491,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/491.png",
+        "type": "mixed"
+    },
+    {
+        "id": 492,
+        "latex": "\\pi 9^2 + 9y^2 + 3y + 9",
+        "image": "images/492.png",
+        "type": "mixed"
+    },
+    {
+        "id": 493,
+        "latex": "9x^2 + 8x + 1 + \\sin(x)",
+        "image": "images/493.png",
+        "type": "mixed"
+    },
+    {
+        "id": 494,
+        "latex": "\\cos(x) + e^{y}",
+        "image": "images/494.png",
+        "type": "mixed"
+    },
+    {
+        "id": 495,
+        "latex": "\\ln(y) + 2^{y}",
+        "image": "images/495.png",
+        "type": "mixed"
+    },
+    {
+        "id": 496,
+        "latex": "3y^2 + 2y + 8 + \\sin(x)",
+        "image": "images/496.png",
+        "type": "mixed"
+    },
+    {
+        "id": 497,
+        "latex": "\\pi 1^2 + 6y^2 + 1y + 2",
+        "image": "images/497.png",
+        "type": "mixed"
+    },
+    {
+        "id": 498,
+        "latex": "\\frac{\\sin(y)}{1y^2 + 8y + 8}",
+        "image": "images/498.png",
+        "type": "mixed"
+    },
+    {
+        "id": 501,
+        "latex": "a_n = 7 + (n-1)9",
+        "image": "images/501.png",
+        "type": "mixed"
+    },
+    {
+        "id": 502,
+        "latex": "a_n = 4 + (n-1)8",
+        "image": "images/502.png",
+        "type": "mixed"
+    },
+    {
+        "id": 503,
+        "latex": "\\pi 10^2 + 7y^2 + 3y + 2",
+        "image": "images/503.png",
+        "type": "mixed"
+    },
+    {
+        "id": 504,
+        "latex": "\\frac{d}{dx}\\left(10y^2 + 9y + 6\\right)",
+        "image": "images/504.png",
+        "type": "mixed"
+    },
+    {
+        "id": 505,
+        "latex": "6x^2 + 3x + 7 + 2^{y}",
+        "image": "images/505.png",
+        "type": "mixed"
+    },
+    {
+        "id": 506,
+        "latex": "1x^2 + 9x + 3 + \\sin(x)",
+        "image": "images/506.png",
+        "type": "mixed"
+    },
+    {
+        "id": 507,
+        "latex": "2^{y} + 2x^2 + 5x + 10",
+        "image": "images/507.png",
+        "type": "mixed"
+    },
+    {
+        "id": 509,
+        "latex": "\\frac{\\cos(x)}{1y^2 + 8y + 2}",
+        "image": "images/509.png",
+        "type": "mixed"
+    },
+    {
+        "id": 511,
+        "latex": "e^{x} + \\tan(x)",
+        "image": "images/511.png",
+        "type": "mixed"
+    },
+    {
+        "id": 512,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/512.png",
+        "type": "mixed"
+    },
+    {
+        "id": 513,
+        "latex": "\\int 1y^2 + 1y + 2 \\, dx",
+        "image": "images/513.png",
+        "type": "mixed"
+    },
+    {
+        "id": 514,
+        "latex": "2y^2 + 6y + 10 + \\tan(y)",
+        "image": "images/514.png",
+        "type": "mixed"
+    },
+    {
+        "id": 515,
+        "latex": "7y^2 + 8y + 3 + e^{x}",
+        "image": "images/515.png",
+        "type": "mixed"
+    },
+    {
+        "id": 516,
+        "latex": "10x^2 + 9x + 9 + \\cos(y)",
+        "image": "images/516.png",
+        "type": "mixed"
+    },
+    {
+        "id": 517,
+        "latex": "\\pi 7^2 + 3y^2 + 6y + 9",
+        "image": "images/517.png",
+        "type": "mixed"
+    },
+    {
+        "id": 518,
+        "latex": "a_n = 3 + (n-1)8",
+        "image": "images/518.png",
+        "type": "mixed"
+    },
+    {
+        "id": 519,
+        "latex": "a_n = 10 + (n-1)6",
+        "image": "images/519.png",
+        "type": "mixed"
+    },
+    {
+        "id": 520,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/520.png",
+        "type": "mixed"
+    },
+    {
+        "id": 521,
+        "latex": "\\pi 4^2 + 10x^2 + 2x + 2",
+        "image": "images/521.png",
+        "type": "mixed"
+    },
+    {
+        "id": 522,
+        "latex": "a_n = 10 + (n-1)10",
+        "image": "images/522.png",
+        "type": "mixed"
+    },
+    {
+        "id": 523,
+        "latex": "a_n = 6 + (n-1)2",
+        "image": "images/523.png",
+        "type": "mixed"
+    },
+    {
+        "id": 524,
+        "latex": "5x^2 + 1x + 10 + \\cos(y)",
+        "image": "images/524.png",
+        "type": "mixed"
+    },
+    {
+        "id": 525,
+        "latex": "\\frac{\\cos(y)}{6x^2 + 8x + 5}",
+        "image": "images/525.png",
+        "type": "mixed"
+    },
+    {
+        "id": 526,
+        "latex": "3x^2 + 9x + 4 + \\sin(y)",
+        "image": "images/526.png",
+        "type": "mixed"
+    },
+    {
+        "id": 529,
+        "latex": "3x^2 + 5x + 7 + \\sin(x)",
+        "image": "images/529.png",
+        "type": "mixed"
+    },
+    {
+        "id": 530,
+        "latex": "e^{x} + 8x^2 + 3x + 7",
+        "image": "images/530.png",
+        "type": "mixed"
+    },
+    {
+        "id": 531,
+        "latex": "\\pi 1^2 + 5x^2 + 10x + 2",
+        "image": "images/531.png",
+        "type": "mixed"
+    },
+    {
+        "id": 532,
+        "latex": "a_n = 10 + (n-1)8",
+        "image": "images/532.png",
+        "type": "mixed"
+    },
+    {
+        "id": 533,
+        "latex": "\\frac{\\sin(x)}{10y^2 + 9y + 4}",
+        "image": "images/533.png",
+        "type": "mixed"
+    },
+    {
+        "id": 534,
+        "latex": "\\pi 6^2 + 8x^2 + 5x + 5",
+        "image": "images/534.png",
+        "type": "mixed"
+    },
+    {
+        "id": 535,
+        "latex": "\\ln(x) + 4x^2 + 3x + 2",
+        "image": "images/535.png",
+        "type": "mixed"
+    },
+    {
+        "id": 536,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/536.png",
+        "type": "mixed"
+    },
+    {
+        "id": 537,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/537.png",
+        "type": "mixed"
+    },
+    {
+        "id": 538,
+        "latex": "\\pi 3^2 + 1y^2 + 8y + 7",
+        "image": "images/538.png",
+        "type": "mixed"
+    },
+    {
+        "id": 539,
+        "latex": "\\frac{d}{dx}\\left(\\sin(y)\\right)",
+        "image": "images/539.png",
+        "type": "mixed"
+    },
+    {
+        "id": 540,
+        "latex": "\\frac{d}{dy}\\left(\\sin(y)\\right)",
+        "image": "images/540.png",
+        "type": "mixed"
+    },
+    {
+        "id": 541,
+        "latex": "\\pi 8^2 + 10y^2 + 4y + 7",
+        "image": "images/541.png",
+        "type": "mixed"
+    },
+    {
+        "id": 544,
+        "latex": "4y^2 + 1y + 2 + \\tan(y)",
+        "image": "images/544.png",
+        "type": "mixed"
+    },
+    {
+        "id": 545,
+        "latex": "3y^2 + 6y + 10 + \\tan(y)",
+        "image": "images/545.png",
+        "type": "mixed"
+    },
+    {
+        "id": 546,
+        "latex": "\\int e^{y} \\, dx",
+        "image": "images/546.png",
+        "type": "mixed"
+    },
+    {
+        "id": 547,
+        "latex": "8x^2 + 2x + 6 + e^{y}",
+        "image": "images/547.png",
+        "type": "mixed"
+    },
+    {
+        "id": 548,
+        "latex": "\\frac{\\cos(x)}{6y^2 + 10y + 1}",
+        "image": "images/548.png",
+        "type": "mixed"
+    },
+    {
+        "id": 549,
+        "latex": "\\int 4y^2 + 7y + 3 \\, dx",
+        "image": "images/549.png",
+        "type": "mixed"
+    },
+    {
+        "id": 550,
+        "latex": "a_n = 5 + (n-1)6",
+        "image": "images/550.png",
+        "type": "mixed"
+    },
+    {
+        "id": 551,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/551.png",
+        "type": "mixed"
+    },
+    {
+        "id": 552,
+        "latex": "\\pi 10^2 + 4x^2 + 9x + 10",
+        "image": "images/552.png",
+        "type": "mixed"
+    },
+    {
+        "id": 554,
+        "latex": "9x^2 + 7x + 7 + \\cos(x)",
+        "image": "images/554.png",
+        "type": "mixed"
+    },
+    {
+        "id": 555,
+        "latex": "a_n = 6 + (n-1)2",
+        "image": "images/555.png",
+        "type": "mixed"
+    },
+    {
+        "id": 556,
+        "latex": "7y^2 + 1y + 9 + \\cos(y)",
+        "image": "images/556.png",
+        "type": "mixed"
+    },
+    {
+        "id": 557,
+        "latex": "\\pi 9^2 + 8y^2 + 2y + 8",
+        "image": "images/557.png",
+        "type": "mixed"
+    },
+    {
+        "id": 558,
+        "latex": "\\sin(x) + 8y^2 + 1y + 3",
+        "image": "images/558.png",
+        "type": "mixed"
+    },
+    {
+        "id": 559,
+        "latex": "\\pi 2^2 + 9y^2 + 1y + 1",
+        "image": "images/559.png",
+        "type": "mixed"
+    },
+    {
+        "id": 562,
+        "latex": "a_n = 9 + (n-1)8",
+        "image": "images/562.png",
+        "type": "mixed"
+    },
+    {
+        "id": 563,
+        "latex": "7y^2 + 2y + 10 + \\cos(x)",
+        "image": "images/563.png",
+        "type": "mixed"
+    },
+    {
+        "id": 564,
+        "latex": "7x^2 + 5x + 3 + \\sin(y)",
+        "image": "images/564.png",
+        "type": "mixed"
+    },
+    {
+        "id": 565,
+        "latex": "\\frac{d}{dx}\\left(5x^2 + 1x + 2\\right)",
+        "image": "images/565.png",
+        "type": "mixed"
+    },
+    {
+        "id": 566,
+        "latex": "\\int 6x^2 + 2x + 2 \\, dx",
+        "image": "images/566.png",
+        "type": "mixed"
+    },
+    {
+        "id": 567,
+        "latex": "\\frac{d}{dx}\\left(\\frac{9y^2 + 1y + 5}{1x^2 + 9x + 10}\\right)",
+        "image": "images/567.png",
+        "type": "mixed"
+    },
+    {
+        "id": 568,
+        "latex": "\\pi 9^2 + 7x^2 + 4x + 10",
+        "image": "images/568.png",
+        "type": "mixed"
+    },
+    {
+        "id": 569,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/569.png",
+        "type": "mixed"
+    },
+    {
+        "id": 570,
+        "latex": "\\pi 2^2 + 6y^2 + 4y + 2",
+        "image": "images/570.png",
+        "type": "mixed"
+    },
+    {
+        "id": 571,
+        "latex": "6y^2 + 6y + 3 + \\ln(x)",
+        "image": "images/571.png",
+        "type": "mixed"
+    },
+    {
+        "id": 572,
+        "latex": "\\frac{d}{dx}\\left(\\cos(x)\\right)",
+        "image": "images/572.png",
+        "type": "mixed"
+    },
+    {
+        "id": 573,
+        "latex": "2^{x} + \\cos(x)",
+        "image": "images/573.png",
+        "type": "mixed"
+    },
+    {
+        "id": 574,
+        "latex": "\\pi 10^2 + 1y^2 + 3y + 6",
+        "image": "images/574.png",
+        "type": "mixed"
+    },
+    {
+        "id": 575,
+        "latex": "\\ln(x) + 5y^2 + 3y + 6",
+        "image": "images/575.png",
+        "type": "mixed"
+    },
+    {
+        "id": 577,
+        "latex": "\\frac{\\cos(y)}{9y^2 + 5y + 1}",
+        "image": "images/577.png",
+        "type": "mixed"
+    },
+    {
+        "id": 578,
+        "latex": "\\frac{\\cos(x)}{4y^2 + 1y + 1}",
+        "image": "images/578.png",
+        "type": "mixed"
+    },
+    {
+        "id": 579,
+        "latex": "3y^2 + 3y + 4 + 2^{x}",
+        "image": "images/579.png",
+        "type": "mixed"
+    },
+    {
+        "id": 580,
+        "latex": "a_n = 8 + (n-1)3",
+        "image": "images/580.png",
+        "type": "mixed"
+    },
+    {
+        "id": 581,
+        "latex": "\\int e^{y} \\, dx",
+        "image": "images/581.png",
+        "type": "mixed"
+    },
+    {
+        "id": 582,
+        "latex": "6y^2 + 4y + 4 + \\cos(x)",
+        "image": "images/582.png",
+        "type": "mixed"
+    },
+    {
+        "id": 583,
+        "latex": "\\frac{d}{dy}\\left(10y^2 + 1y + 4\\right)",
+        "image": "images/583.png",
+        "type": "mixed"
+    },
+    {
+        "id": 585,
+        "latex": "\\pi 5^2 + 3x^2 + 5x + 8",
+        "image": "images/585.png",
+        "type": "mixed"
+    },
+    {
+        "id": 587,
+        "latex": "\\frac{\\cos(y)}{9y^2 + 3y + 9}",
+        "image": "images/587.png",
+        "type": "mixed"
+    },
+    {
+        "id": 588,
+        "latex": "\\pi 2^2 + 5y^2 + 7y + 8",
+        "image": "images/588.png",
+        "type": "mixed"
+    },
+    {
+        "id": 589,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/589.png",
+        "type": "mixed"
+    },
+    {
+        "id": 590,
+        "latex": "4x^2 + 9x + 3 + \\tan(y)",
+        "image": "images/590.png",
+        "type": "mixed"
+    },
+    {
+        "id": 591,
+        "latex": "\\pi 3^2 + 6x^2 + 6x + 1",
+        "image": "images/591.png",
+        "type": "mixed"
+    },
+    {
+        "id": 592,
+        "latex": "\\frac{\\sin(x)}{6y^2 + 1y + 3}",
+        "image": "images/592.png",
+        "type": "mixed"
+    },
+    {
+        "id": 593,
+        "latex": "a_n = 8 + (n-1)8",
+        "image": "images/593.png",
+        "type": "mixed"
+    },
+    {
+        "id": 594,
+        "latex": "\\int 5y^2 + 10y + 6 \\, dx",
+        "image": "images/594.png",
+        "type": "mixed"
+    },
+    {
+        "id": 595,
+        "latex": "\\tan(x) + \\ln(x)",
+        "image": "images/595.png",
+        "type": "mixed"
+    },
+    {
+        "id": 596,
+        "latex": "\\frac{\\cos(y)}{10y^2 + 2y + 3}",
+        "image": "images/596.png",
+        "type": "mixed"
+    },
+    {
+        "id": 597,
+        "latex": "\\int 3y^2 + 3y + 8 \\, dx",
+        "image": "images/597.png",
+        "type": "mixed"
+    },
+    {
+        "id": 598,
+        "latex": "9x^2 + 9x + 8 + \\sin(x)",
+        "image": "images/598.png",
+        "type": "mixed"
+    },
+    {
+        "id": 599,
+        "latex": "\\frac{d}{dy}\\left(\\frac{3y^2 + 10y + 1}{3x^2 + 2x + 1}\\right)",
+        "image": "images/599.png",
+        "type": "mixed"
+    },
+    {
+        "id": 600,
+        "latex": "7y^2 + 5y + 2 + \\cos(y)",
+        "image": "images/600.png",
+        "type": "mixed"
+    },
+    {
+        "id": 601,
+        "latex": "\\tan(y) + \\ln(x)",
+        "image": "images/601.png",
+        "type": "mixed"
+    },
+    {
+        "id": 603,
+        "latex": "\\frac{d}{dy}\\left(\\frac{4x^2 + 3x + 6}{6x^2 + 1x + 7}\\right)",
+        "image": "images/603.png",
+        "type": "mixed"
+    },
+    {
+        "id": 604,
+        "latex": "a_n = 8 + (n-1)4",
+        "image": "images/604.png",
+        "type": "mixed"
+    },
+    {
+        "id": 605,
+        "latex": "\\int 1x^2 + 8x + 5 \\, dx",
+        "image": "images/605.png",
+        "type": "mixed"
+    },
+    {
+        "id": 607,
+        "latex": "e^{y} + \\ln(x)",
+        "image": "images/607.png",
+        "type": "mixed"
+    },
+    {
+        "id": 608,
+        "latex": "\\ln(x) + \\cos(x)",
+        "image": "images/608.png",
+        "type": "mixed"
+    },
+    {
+        "id": 609,
+        "latex": "\\frac{d}{dx}\\left(2^{x}\\right)",
+        "image": "images/609.png",
+        "type": "mixed"
+    },
+    {
+        "id": 611,
+        "latex": "\\frac{\\tan(y)}{10y^2 + 8y + 9}",
+        "image": "images/611.png",
+        "type": "mixed"
+    },
+    {
+        "id": 612,
+        "latex": "\\pi 3^2 + 2y^2 + 2y + 4",
+        "image": "images/612.png",
+        "type": "mixed"
+    },
+    {
+        "id": 613,
+        "latex": "\\frac{d}{dx}\\left(2^{y}\\right)",
+        "image": "images/613.png",
+        "type": "mixed"
+    },
+    {
+        "id": 614,
+        "latex": "\\pi 4^2 + 4x^2 + 9x + 3",
+        "image": "images/614.png",
+        "type": "mixed"
+    },
+    {
+        "id": 615,
+        "latex": "a_n = 1 + (n-1)3",
+        "image": "images/615.png",
+        "type": "mixed"
+    },
+    {
+        "id": 616,
+        "latex": "8y^2 + 2y + 1 + \\tan(y)",
+        "image": "images/616.png",
+        "type": "mixed"
+    },
+    {
+        "id": 617,
+        "latex": "\\pi 4^2 + 10y^2 + 9y + 4",
+        "image": "images/617.png",
+        "type": "mixed"
+    },
+    {
+        "id": 618,
+        "latex": "\\tan(x) + 2^{x}",
+        "image": "images/618.png",
+        "type": "mixed"
+    },
+    {
+        "id": 619,
+        "latex": "\\frac{\\cos(y)}{7y^2 + 1y + 7}",
+        "image": "images/619.png",
+        "type": "mixed"
+    },
+    {
+        "id": 620,
+        "latex": "3y^2 + 9y + 5 + \\cos(y)",
+        "image": "images/620.png",
+        "type": "mixed"
+    },
+    {
+        "id": 621,
+        "latex": "e^{y} + 5y^2 + 5y + 5",
+        "image": "images/621.png",
+        "type": "mixed"
+    },
+    {
+        "id": 622,
+        "latex": "\\pi 3^2 + 5y^2 + 5y + 7",
+        "image": "images/622.png",
+        "type": "mixed"
+    },
+    {
+        "id": 623,
+        "latex": "\\pi 3^2 + 6x^2 + 10x + 5",
+        "image": "images/623.png",
+        "type": "mixed"
+    },
+    {
+        "id": 624,
+        "latex": "\\cos(y) + 3y^2 + 5y + 9",
+        "image": "images/624.png",
+        "type": "mixed"
+    },
+    {
+        "id": 625,
+        "latex": "\\int 1y^2 + 2y + 4 \\, dx",
+        "image": "images/625.png",
+        "type": "mixed"
+    },
+    {
+        "id": 626,
+        "latex": "1y^2 + 8y + 3 + 2^{x}",
+        "image": "images/626.png",
+        "type": "mixed"
+    },
+    {
+        "id": 627,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/627.png",
+        "type": "mixed"
+    },
+    {
+        "id": 628,
+        "latex": "\\frac{\\tan(x)}{6y^2 + 1y + 10}",
+        "image": "images/628.png",
+        "type": "mixed"
+    },
+    {
+        "id": 629,
+        "latex": "a_n = 4 + (n-1)4",
+        "image": "images/629.png",
+        "type": "mixed"
+    },
+    {
+        "id": 630,
+        "latex": "\\int \\cos(x) \\, dx",
+        "image": "images/630.png",
+        "type": "mixed"
+    },
+    {
+        "id": 631,
+        "latex": "\\frac{d}{dx}\\left(e^{x}\\right)",
+        "image": "images/631.png",
+        "type": "mixed"
+    },
+    {
+        "id": 632,
+        "latex": "a_n = 8 + (n-1)6",
+        "image": "images/632.png",
+        "type": "mixed"
+    },
+    {
+        "id": 634,
+        "latex": "\\frac{\\cos(x)}{9x^2 + 1x + 10}",
+        "image": "images/634.png",
+        "type": "mixed"
+    },
+    {
+        "id": 635,
+        "latex": "\\frac{d}{dy}\\left(\\frac{5y^2 + 1y + 10}{10x^2 + 7x + 10}\\right)",
+        "image": "images/635.png",
+        "type": "mixed"
+    },
+    {
+        "id": 636,
+        "latex": "\\frac{\\sin(x)}{8y^2 + 7y + 7}",
+        "image": "images/636.png",
+        "type": "mixed"
+    },
+    {
+        "id": 637,
+        "latex": "\\frac{d}{dx}\\left(e^{x}\\right)",
+        "image": "images/637.png",
+        "type": "mixed"
+    },
+    {
+        "id": 638,
+        "latex": "\\frac{\\cos(y)}{7y^2 + 4y + 10}",
+        "image": "images/638.png",
+        "type": "mixed"
+    },
+    {
+        "id": 639,
+        "latex": "\\frac{d}{dy}\\left(\\tan(x)\\right)",
+        "image": "images/639.png",
+        "type": "mixed"
+    },
+    {
+        "id": 641,
+        "latex": "2x^2 + 1x + 7 + \\sin(x)",
+        "image": "images/641.png",
+        "type": "mixed"
+    },
+    {
+        "id": 643,
+        "latex": "\\frac{d}{dy}\\left(7x^2 + 9x + 1\\right)",
+        "image": "images/643.png",
+        "type": "mixed"
+    },
+    {
+        "id": 644,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/644.png",
+        "type": "mixed"
+    },
+    {
+        "id": 645,
+        "latex": "\\pi 5^2 + 1x^2 + 7x + 6",
+        "image": "images/645.png",
+        "type": "mixed"
+    },
+    {
+        "id": 647,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/647.png",
+        "type": "mixed"
+    },
+    {
+        "id": 649,
+        "latex": "\\pi 2^2 + 8x^2 + 3x + 2",
+        "image": "images/649.png",
+        "type": "mixed"
+    },
+    {
+        "id": 650,
+        "latex": "3y^2 + 6y + 7 + \\cos(y)",
+        "image": "images/650.png",
+        "type": "mixed"
+    },
+    {
+        "id": 652,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/652.png",
+        "type": "mixed"
+    },
+    {
+        "id": 653,
+        "latex": "\\pi 5^2 + 4y^2 + 5y + 4",
+        "image": "images/653.png",
+        "type": "mixed"
+    },
+    {
+        "id": 654,
+        "latex": "\\pi 7^2 + 10x^2 + 10x + 6",
+        "image": "images/654.png",
+        "type": "mixed"
+    },
+    {
+        "id": 655,
+        "latex": "\\frac{\\tan(y)}{9x^2 + 2x + 7}",
+        "image": "images/655.png",
+        "type": "mixed"
+    },
+    {
+        "id": 656,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/656.png",
+        "type": "mixed"
+    },
+    {
+        "id": 657,
+        "latex": "\\frac{d}{dy}\\left(\\frac{5y^2 + 1y + 10}{3y^2 + 7y + 2}\\right)",
+        "image": "images/657.png",
+        "type": "mixed"
+    },
+    {
+        "id": 658,
+        "latex": "e^{y} + \\tan(y)",
+        "image": "images/658.png",
+        "type": "mixed"
+    },
+    {
+        "id": 659,
+        "latex": "\\frac{\\sin(x)}{8y^2 + 1y + 10}",
+        "image": "images/659.png",
+        "type": "mixed"
+    },
+    {
+        "id": 660,
+        "latex": "10y^2 + 6y + 1 + \\cos(x)",
+        "image": "images/660.png",
+        "type": "mixed"
+    },
+    {
+        "id": 661,
+        "latex": "\\sin(x) + \\ln(y)",
+        "image": "images/661.png",
+        "type": "mixed"
+    },
+    {
+        "id": 662,
+        "latex": "\\frac{d}{dy}\\left(e^{x}\\right)",
+        "image": "images/662.png",
+        "type": "mixed"
+    },
+    {
+        "id": 663,
+        "latex": "\\int 2y^2 + 10y + 6 \\, dx",
+        "image": "images/663.png",
+        "type": "mixed"
+    },
+    {
+        "id": 664,
+        "latex": "1x^2 + 3x + 4 + e^{y}",
+        "image": "images/664.png",
+        "type": "mixed"
+    },
+    {
+        "id": 665,
+        "latex": "1y^2 + 2y + 5 + \\ln(x)",
+        "image": "images/665.png",
+        "type": "mixed"
+    },
+    {
+        "id": 666,
+        "latex": "6y^2 + 5y + 10 + \\tan(x)",
+        "image": "images/666.png",
+        "type": "mixed"
+    },
+    {
+        "id": 667,
+        "latex": "a_n = 3 + (n-1)4",
+        "image": "images/667.png",
+        "type": "mixed"
+    },
+    {
+        "id": 668,
+        "latex": "2x^2 + 10x + 2 + \\ln(y)",
+        "image": "images/668.png",
+        "type": "mixed"
+    },
+    {
+        "id": 669,
+        "latex": "2x^2 + 7x + 8 + e^{x}",
+        "image": "images/669.png",
+        "type": "mixed"
+    },
+    {
+        "id": 670,
+        "latex": "a_n = 6 + (n-1)2",
+        "image": "images/670.png",
+        "type": "mixed"
+    },
+    {
+        "id": 671,
+        "latex": "\\pi 8^2 + 8y^2 + 10y + 3",
+        "image": "images/671.png",
+        "type": "mixed"
+    },
+    {
+        "id": 672,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/672.png",
+        "type": "mixed"
+    },
+    {
+        "id": 673,
+        "latex": "\\frac{d}{dy}\\left(\\sin(x)\\right)",
+        "image": "images/673.png",
+        "type": "mixed"
+    },
+    {
+        "id": 674,
+        "latex": "6y^2 + 10y + 10 + \\sin(y)",
+        "image": "images/674.png",
+        "type": "mixed"
+    },
+    {
+        "id": 675,
+        "latex": "8y^2 + 2y + 4 + \\tan(x)",
+        "image": "images/675.png",
+        "type": "mixed"
+    },
+    {
+        "id": 676,
+        "latex": "a_n = 6 + (n-1)5",
+        "image": "images/676.png",
+        "type": "mixed"
+    },
+    {
+        "id": 677,
+        "latex": "e^{y} + \\sin(x)",
+        "image": "images/677.png",
+        "type": "mixed"
+    },
+    {
+        "id": 679,
+        "latex": "a_n = 3 + (n-1)2",
+        "image": "images/679.png",
+        "type": "mixed"
+    },
+    {
+        "id": 681,
+        "latex": "e^{x} + \\tan(y)",
+        "image": "images/681.png",
+        "type": "mixed"
+    },
+    {
+        "id": 682,
+        "latex": "\\pi 6^2 + 2y^2 + 10y + 8",
+        "image": "images/682.png",
+        "type": "mixed"
+    },
+    {
+        "id": 683,
+        "latex": "8x^2 + 6x + 7 + \\cos(y)",
+        "image": "images/683.png",
+        "type": "mixed"
+    },
+    {
+        "id": 684,
+        "latex": "a_n = 1 + (n-1)8",
+        "image": "images/684.png",
+        "type": "mixed"
+    },
+    {
+        "id": 685,
+        "latex": "10y^2 + 10y + 4 + \\tan(y)",
+        "image": "images/685.png",
+        "type": "mixed"
+    },
+    {
+        "id": 686,
+        "latex": "\\cos(x) + e^{y}",
+        "image": "images/686.png",
+        "type": "mixed"
+    },
+    {
+        "id": 687,
+        "latex": "7x^2 + 7x + 7 + \\cos(y)",
+        "image": "images/687.png",
+        "type": "mixed"
+    },
+    {
+        "id": 688,
+        "latex": "\\int 5y^2 + 3y + 2 \\, dx",
+        "image": "images/688.png",
+        "type": "mixed"
+    },
+    {
+        "id": 689,
+        "latex": "1x^2 + 6x + 6 + \\cos(x)",
+        "image": "images/689.png",
+        "type": "mixed"
+    },
+    {
+        "id": 690,
+        "latex": "\\pi 4^2 + 4y^2 + 2y + 2",
+        "image": "images/690.png",
+        "type": "mixed"
+    },
+    {
+        "id": 691,
+        "latex": "\\frac{\\cos(y)}{5y^2 + 1y + 7}",
+        "image": "images/691.png",
+        "type": "mixed"
+    },
+    {
+        "id": 692,
+        "latex": "\\frac{d}{dx}\\left(\\frac{8x^2 + 4x + 7}{2y^2 + 7y + 8}\\right)",
+        "image": "images/692.png",
+        "type": "mixed"
+    },
+    {
+        "id": 694,
+        "latex": "9x^2 + 9x + 5 + \\sin(y)",
+        "image": "images/694.png",
+        "type": "mixed"
+    },
+    {
+        "id": 695,
+        "latex": "\\frac{\\sin(x)}{1y^2 + 3y + 4}",
+        "image": "images/695.png",
+        "type": "mixed"
+    },
+    {
+        "id": 697,
+        "latex": "\\int 8x^2 + 7x + 9 \\, dx",
+        "image": "images/697.png",
+        "type": "mixed"
+    },
+    {
+        "id": 698,
+        "latex": "\\frac{\\tan(x)}{8x^2 + 5x + 7}",
+        "image": "images/698.png",
+        "type": "mixed"
+    },
+    {
+        "id": 699,
+        "latex": "a_n = 3 + (n-1)9",
+        "image": "images/699.png",
+        "type": "mixed"
+    },
+    {
+        "id": 700,
+        "latex": "\\frac{\\cos(x)}{1y^2 + 7y + 6}",
+        "image": "images/700.png",
+        "type": "mixed"
+    },
+    {
+        "id": 701,
+        "latex": "\\pi 10^2 + 6y^2 + 2y + 1",
+        "image": "images/701.png",
+        "type": "mixed"
+    },
+    {
+        "id": 702,
+        "latex": "\\pi 8^2 + 9x^2 + 8x + 7",
+        "image": "images/702.png",
+        "type": "mixed"
+    },
+    {
+        "id": 704,
+        "latex": "\\frac{d}{dy}\\left(2^{x}\\right)",
+        "image": "images/704.png",
+        "type": "mixed"
+    },
+    {
+        "id": 705,
+        "latex": "\\pi 7^2 + 9y^2 + 10y + 6",
+        "image": "images/705.png",
+        "type": "mixed"
+    },
+    {
+        "id": 706,
+        "latex": "2^{x} + \\ln(y)",
+        "image": "images/706.png",
+        "type": "mixed"
+    },
+    {
+        "id": 707,
+        "latex": "4x^2 + 4x + 8 + \\tan(y)",
+        "image": "images/707.png",
+        "type": "mixed"
+    },
+    {
+        "id": 708,
+        "latex": "\\cos(y) + \\ln(y)",
+        "image": "images/708.png",
+        "type": "mixed"
+    },
+    {
+        "id": 709,
+        "latex": "\\frac{d}{dy}\\left(\\cos(y)\\right)",
+        "image": "images/709.png",
+        "type": "mixed"
+    },
+    {
+        "id": 710,
+        "latex": "\\frac{d}{dx}\\left(2^{x}\\right)",
+        "image": "images/710.png",
+        "type": "mixed"
+    },
+    {
+        "id": 711,
+        "latex": "2y^2 + 3y + 8 + \\tan(y)",
+        "image": "images/711.png",
+        "type": "mixed"
+    },
+    {
+        "id": 712,
+        "latex": "a_n = 5 + (n-1)6",
+        "image": "images/712.png",
+        "type": "mixed"
+    },
+    {
+        "id": 713,
+        "latex": "\\int 10x^2 + 2x + 1 \\, dx",
+        "image": "images/713.png",
+        "type": "mixed"
+    },
+    {
+        "id": 714,
+        "latex": "\\pi 7^2 + 5y^2 + 2y + 4",
+        "image": "images/714.png",
+        "type": "mixed"
+    },
+    {
+        "id": 715,
+        "latex": "\\int 1y^2 + 1y + 7 \\, dx",
+        "image": "images/715.png",
+        "type": "mixed"
+    },
+    {
+        "id": 716,
+        "latex": "\\frac{\\tan(x)}{6y^2 + 1y + 2}",
+        "image": "images/716.png",
+        "type": "mixed"
+    },
+    {
+        "id": 717,
+        "latex": "3y^2 + 9y + 2 + \\sin(y)",
+        "image": "images/717.png",
+        "type": "mixed"
+    },
+    {
+        "id": 718,
+        "latex": "\\int \\tan(y) \\, dx",
+        "image": "images/718.png",
+        "type": "mixed"
+    },
+    {
+        "id": 719,
+        "latex": "7y^2 + 8y + 8 + \\cos(x)",
+        "image": "images/719.png",
+        "type": "mixed"
+    },
+    {
+        "id": 720,
+        "latex": "\\cos(x) + \\ln(y)",
+        "image": "images/720.png",
+        "type": "mixed"
+    },
+    {
+        "id": 721,
+        "latex": "\\pi 4^2 + 3x^2 + 7x + 7",
+        "image": "images/721.png",
+        "type": "mixed"
+    },
+    {
+        "id": 722,
+        "latex": "e^{y} + \\ln(x)",
+        "image": "images/722.png",
+        "type": "mixed"
+    },
+    {
+        "id": 723,
+        "latex": "\\frac{\\cos(x)}{2y^2 + 10y + 7}",
+        "image": "images/723.png",
+        "type": "mixed"
+    },
+    {
+        "id": 724,
+        "latex": "\\int 2x^2 + 5x + 8 \\, dx",
+        "image": "images/724.png",
+        "type": "mixed"
+    },
+    {
+        "id": 725,
+        "latex": "\\pi 5^2 + 9x^2 + 8x + 3",
+        "image": "images/725.png",
+        "type": "mixed"
+    },
+    {
+        "id": 727,
+        "latex": "\\pi 4^2 + 1y^2 + 1y + 5",
+        "image": "images/727.png",
+        "type": "mixed"
+    },
+    {
+        "id": 728,
+        "latex": "9x^2 + 1x + 2 + \\tan(y)",
+        "image": "images/728.png",
+        "type": "mixed"
+    },
+    {
+        "id": 730,
+        "latex": "\\pi 8^2 + 8x^2 + 3x + 1",
+        "image": "images/730.png",
+        "type": "mixed"
+    },
+    {
+        "id": 731,
+        "latex": "\\ln(x) + e^{x}",
+        "image": "images/731.png",
+        "type": "mixed"
+    },
+    {
+        "id": 733,
+        "latex": "\\pi 6^2 + 4x^2 + 9x + 8",
+        "image": "images/733.png",
+        "type": "mixed"
+    },
+    {
+        "id": 734,
+        "latex": "\\frac{d}{dy}\\left(\\frac{8y^2 + 8y + 8}{6x^2 + 5x + 10}\\right)",
+        "image": "images/734.png",
+        "type": "mixed"
+    },
+    {
+        "id": 735,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/735.png",
+        "type": "mixed"
+    },
+    {
+        "id": 736,
+        "latex": "\\pi 9^2 + 6x^2 + 2x + 8",
+        "image": "images/736.png",
+        "type": "mixed"
+    },
+    {
+        "id": 737,
+        "latex": "\\int 1x^2 + 3x + 1 \\, dx",
+        "image": "images/737.png",
+        "type": "mixed"
+    },
+    {
+        "id": 738,
+        "latex": "\\frac{\\cos(x)}{5y^2 + 5y + 5}",
+        "image": "images/738.png",
+        "type": "mixed"
+    },
+    {
+        "id": 739,
+        "latex": "\\pi 2^2 + 9x^2 + 10x + 10",
+        "image": "images/739.png",
+        "type": "mixed"
+    },
+    {
+        "id": 740,
+        "latex": "9x^2 + 6x + 10 + \\sin(x)",
+        "image": "images/740.png",
+        "type": "mixed"
+    },
+    {
+        "id": 742,
+        "latex": "\\pi 8^2 + 10x^2 + 4x + 9",
+        "image": "images/742.png",
+        "type": "mixed"
+    },
+    {
+        "id": 743,
+        "latex": "a_n = 2 + (n-1)8",
+        "image": "images/743.png",
+        "type": "mixed"
+    },
+    {
+        "id": 744,
+        "latex": "\\pi 6^2 + 4x^2 + 6x + 2",
+        "image": "images/744.png",
+        "type": "mixed"
+    },
+    {
+        "id": 746,
+        "latex": "\\frac{\\sin(y)}{7y^2 + 4y + 10}",
+        "image": "images/746.png",
+        "type": "mixed"
+    },
+    {
+        "id": 747,
+        "latex": "\\pi 6^2 + 3y^2 + 10y + 4",
+        "image": "images/747.png",
+        "type": "mixed"
+    },
+    {
+        "id": 748,
+        "latex": "a_n = 10 + (n-1)3",
+        "image": "images/748.png",
+        "type": "mixed"
+    },
+    {
+        "id": 749,
+        "latex": "\\frac{d}{dx}\\left(5x^2 + 8x + 3\\right)",
+        "image": "images/749.png",
+        "type": "mixed"
+    },
+    {
+        "id": 750,
+        "latex": "2x^2 + 3x + 5 + \\tan(y)",
+        "image": "images/750.png",
+        "type": "mixed"
+    },
+    {
+        "id": 751,
+        "latex": "\\pi 2^2 + 6x^2 + 5x + 8",
+        "image": "images/751.png",
+        "type": "mixed"
+    },
+    {
+        "id": 752,
+        "latex": "1x^2 + 7x + 3 + \\sin(x)",
+        "image": "images/752.png",
+        "type": "mixed"
+    },
+    {
+        "id": 753,
+        "latex": "a_n = 9 + (n-1)10",
+        "image": "images/753.png",
+        "type": "mixed"
+    },
+    {
+        "id": 754,
+        "latex": "\\sin(y) + \\ln(x)",
+        "image": "images/754.png",
+        "type": "mixed"
+    },
+    {
+        "id": 755,
+        "latex": "\\int 4x^2 + 1x + 7 \\, dx",
+        "image": "images/755.png",
+        "type": "mixed"
+    },
+    {
+        "id": 756,
+        "latex": "7y^2 + 7y + 7 + \\sin(y)",
+        "image": "images/756.png",
+        "type": "mixed"
+    },
+    {
+        "id": 757,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/757.png",
+        "type": "mixed"
+    },
+    {
+        "id": 758,
+        "latex": "\\frac{\\tan(x)}{8y^2 + 1y + 10}",
+        "image": "images/758.png",
+        "type": "mixed"
+    },
+    {
+        "id": 760,
+        "latex": "\\frac{\\sin(y)}{5x^2 + 7x + 9}",
+        "image": "images/760.png",
+        "type": "mixed"
+    },
+    {
+        "id": 761,
+        "latex": "\\frac{\\sin(y)}{5x^2 + 8x + 9}",
+        "image": "images/761.png",
+        "type": "mixed"
+    },
+    {
+        "id": 762,
+        "latex": "\\ln(y) + 2^{y}",
+        "image": "images/762.png",
+        "type": "mixed"
+    },
+    {
+        "id": 763,
+        "latex": "\\frac{d}{dy}\\left(e^{y}\\right)",
+        "image": "images/763.png",
+        "type": "mixed"
+    },
+    {
+        "id": 764,
+        "latex": "7x^2 + 2x + 2 + \\tan(x)",
+        "image": "images/764.png",
+        "type": "mixed"
+    },
+    {
+        "id": 765,
+        "latex": "\\frac{d}{dx}\\left(\\tan(x)\\right)",
+        "image": "images/765.png",
+        "type": "mixed"
+    },
+    {
+        "id": 766,
+        "latex": "\\int 4x^2 + 9x + 3 \\, dx",
+        "image": "images/766.png",
+        "type": "mixed"
+    },
+    {
+        "id": 767,
+        "latex": "e^{x} + \\tan(y)",
+        "image": "images/767.png",
+        "type": "mixed"
+    },
+    {
+        "id": 768,
+        "latex": "\\frac{\\sin(x)}{10y^2 + 1y + 1}",
+        "image": "images/768.png",
+        "type": "mixed"
+    },
+    {
+        "id": 769,
+        "latex": "8x^2 + 8x + 2 + 2^{y}",
+        "image": "images/769.png",
+        "type": "mixed"
+    },
+    {
+        "id": 770,
+        "latex": "\\frac{\\tan(x)}{6x^2 + 3x + 9}",
+        "image": "images/770.png",
+        "type": "mixed"
+    },
+    {
+        "id": 771,
+        "latex": "6y^2 + 4y + 3 + \\tan(y)",
+        "image": "images/771.png",
+        "type": "mixed"
+    },
+    {
+        "id": 773,
+        "latex": "\\int 7y^2 + 6y + 7 \\, dx",
+        "image": "images/773.png",
+        "type": "mixed"
+    },
+    {
+        "id": 775,
+        "latex": "2^{y} + \\ln(y)",
+        "image": "images/775.png",
+        "type": "mixed"
+    },
+    {
+        "id": 776,
+        "latex": "3x^2 + 1x + 6 + \\cos(y)",
+        "image": "images/776.png",
+        "type": "mixed"
+    },
+    {
+        "id": 777,
+        "latex": "\\pi 2^2 + 10x^2 + 5x + 5",
+        "image": "images/777.png",
+        "type": "mixed"
+    },
+    {
+        "id": 778,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/778.png",
+        "type": "mixed"
+    },
+    {
+        "id": 780,
+        "latex": "\\pi 6^2 + 9y^2 + 10y + 7",
+        "image": "images/780.png",
+        "type": "mixed"
+    },
+    {
+        "id": 781,
+        "latex": "\\frac{\\cos(y)}{3x^2 + 9x + 1}",
+        "image": "images/781.png",
+        "type": "mixed"
+    },
+    {
+        "id": 782,
+        "latex": "\\frac{\\sin(y)}{8x^2 + 9x + 10}",
+        "image": "images/782.png",
+        "type": "mixed"
+    },
+    {
+        "id": 784,
+        "latex": "\\pi 6^2 + 8x^2 + 1x + 8",
+        "image": "images/784.png",
+        "type": "mixed"
+    },
+    {
+        "id": 785,
+        "latex": "2^{x} + 6y^2 + 6y + 1",
+        "image": "images/785.png",
+        "type": "mixed"
+    },
+    {
+        "id": 786,
+        "latex": "8x^2 + 1x + 5 + \\tan(x)",
+        "image": "images/786.png",
+        "type": "mixed"
+    },
+    {
+        "id": 787,
+        "latex": "2x^2 + 9x + 5 + \\tan(x)",
+        "image": "images/787.png",
+        "type": "mixed"
+    },
+    {
+        "id": 788,
+        "latex": "\\int 10y^2 + 8y + 7 \\, dx",
+        "image": "images/788.png",
+        "type": "mixed"
+    },
+    {
+        "id": 789,
+        "latex": "\\pi 1^2 + 10y^2 + 2y + 8",
+        "image": "images/789.png",
+        "type": "mixed"
+    },
+    {
+        "id": 790,
+        "latex": "2x^2 + 7x + 8 + \\cos(y)",
+        "image": "images/790.png",
+        "type": "mixed"
+    },
+    {
+        "id": 791,
+        "latex": "\\frac{\\cos(x)}{1y^2 + 2y + 9}",
+        "image": "images/791.png",
+        "type": "mixed"
+    },
+    {
+        "id": 792,
+        "latex": "6y^2 + 3y + 1 + \\sin(y)",
+        "image": "images/792.png",
+        "type": "mixed"
+    },
+    {
+        "id": 793,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/793.png",
+        "type": "mixed"
+    },
+    {
+        "id": 794,
+        "latex": "\\frac{d}{dy}\\left(\\frac{5x^2 + 5x + 8}{8y^2 + 10y + 4}\\right)",
+        "image": "images/794.png",
+        "type": "mixed"
+    },
+    {
+        "id": 795,
+        "latex": "\\frac{\\cos(x)}{5x^2 + 2x + 6}",
+        "image": "images/795.png",
+        "type": "mixed"
+    },
+    {
+        "id": 796,
+        "latex": "\\pi 10^2 + 8x^2 + 1x + 2",
+        "image": "images/796.png",
+        "type": "mixed"
+    },
+    {
+        "id": 797,
+        "latex": "a_n = 5 + (n-1)8",
+        "image": "images/797.png",
+        "type": "mixed"
+    },
+    {
+        "id": 798,
+        "latex": "\\int \\cos(y) \\, dx",
+        "image": "images/798.png",
+        "type": "mixed"
+    },
+    {
+        "id": 799,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/799.png",
+        "type": "mixed"
+    },
+    {
+        "id": 800,
+        "latex": "\\frac{d}{dx}\\left(4x^2 + 10x + 8\\right)",
+        "image": "images/800.png",
+        "type": "mixed"
+    },
+    {
+        "id": 801,
+        "latex": "\\int 7x^2 + 2x + 8 \\, dx",
+        "image": "images/801.png",
+        "type": "mixed"
+    },
+    {
+        "id": 802,
+        "latex": "\\pi 3^2 + 5y^2 + 6y + 6",
+        "image": "images/802.png",
+        "type": "mixed"
+    },
+    {
+        "id": 803,
+        "latex": "\\int e^{x} \\, dx",
+        "image": "images/803.png",
+        "type": "mixed"
+    },
+    {
+        "id": 804,
+        "latex": "e^{y} + \\ln(x)",
+        "image": "images/804.png",
+        "type": "mixed"
+    },
+    {
+        "id": 805,
+        "latex": "\\pi 4^2 + 9x^2 + 6x + 7",
+        "image": "images/805.png",
+        "type": "mixed"
+    },
+    {
+        "id": 806,
+        "latex": "\\ln(x) + 8x^2 + 8x + 6",
+        "image": "images/806.png",
+        "type": "mixed"
+    },
+    {
+        "id": 807,
+        "latex": "a_n = 3 + (n-1)9",
+        "image": "images/807.png",
+        "type": "mixed"
+    },
+    {
+        "id": 808,
+        "latex": "a_n = 3 + (n-1)5",
+        "image": "images/808.png",
+        "type": "mixed"
+    },
+    {
+        "id": 809,
+        "latex": "\\frac{\\sin(x)}{3y^2 + 7y + 7}",
+        "image": "images/809.png",
+        "type": "mixed"
+    },
+    {
+        "id": 810,
+        "latex": "3x^2 + 5x + 3 + \\cos(x)",
+        "image": "images/810.png",
+        "type": "mixed"
+    },
+    {
+        "id": 812,
+        "latex": "\\frac{\\tan(y)}{2x^2 + 5x + 10}",
+        "image": "images/812.png",
+        "type": "mixed"
+    },
+    {
+        "id": 814,
+        "latex": "\\frac{\\tan(y)}{9x^2 + 10x + 5}",
+        "image": "images/814.png",
+        "type": "mixed"
+    },
+    {
+        "id": 815,
+        "latex": "10x^2 + 8x + 7 + \\cos(x)",
+        "image": "images/815.png",
+        "type": "mixed"
+    },
+    {
+        "id": 816,
+        "latex": "10y^2 + 5y + 4 + \\sin(y)",
+        "image": "images/816.png",
+        "type": "mixed"
+    },
+    {
+        "id": 817,
+        "latex": "\\int \\sin(y) \\, dx",
+        "image": "images/817.png",
+        "type": "mixed"
+    },
+    {
+        "id": 819,
+        "latex": "\\int 6x^2 + 10x + 10 \\, dx",
+        "image": "images/819.png",
+        "type": "mixed"
+    },
+    {
+        "id": 820,
+        "latex": "\\tan(x) + e^{y}",
+        "image": "images/820.png",
+        "type": "mixed"
+    },
+    {
+        "id": 823,
+        "latex": "\\tan(x) + 4x^2 + 10x + 4",
+        "image": "images/823.png",
+        "type": "mixed"
+    },
+    {
+        "id": 825,
+        "latex": "a_n = 1 + (n-1)3",
+        "image": "images/825.png",
+        "type": "mixed"
+    },
+    {
+        "id": 826,
+        "latex": "\\frac{d}{dx}\\left(e^{x}\\right)",
+        "image": "images/826.png",
+        "type": "mixed"
+    },
+    {
+        "id": 827,
+        "latex": "a_n = 1 + (n-1)10",
+        "image": "images/827.png",
+        "type": "mixed"
+    },
+    {
+        "id": 828,
+        "latex": "\\frac{\\sin(y)}{5x^2 + 3x + 5}",
+        "image": "images/828.png",
+        "type": "mixed"
+    },
+    {
+        "id": 830,
+        "latex": "a_n = 6 + (n-1)7",
+        "image": "images/830.png",
+        "type": "mixed"
+    },
+    {
+        "id": 831,
+        "latex": "\\pi 5^2 + 8x^2 + 7x + 6",
+        "image": "images/831.png",
+        "type": "mixed"
+    },
+    {
+        "id": 833,
+        "latex": "\\pi 1^2 + 8x^2 + 5x + 2",
+        "image": "images/833.png",
+        "type": "mixed"
+    },
+    {
+        "id": 834,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/834.png",
+        "type": "mixed"
+    },
+    {
+        "id": 836,
+        "latex": "\\frac{d}{dy}\\left(4x^2 + 5x + 9\\right)",
+        "image": "images/836.png",
+        "type": "mixed"
+    },
+    {
+        "id": 838,
+        "latex": "\\frac{\\cos(y)}{4y^2 + 9y + 1}",
+        "image": "images/838.png",
+        "type": "mixed"
+    },
+    {
+        "id": 839,
+        "latex": "\\ln(y) + e^{y}",
+        "image": "images/839.png",
+        "type": "mixed"
+    },
+    {
+        "id": 840,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/840.png",
+        "type": "mixed"
+    },
+    {
+        "id": 841,
+        "latex": "\\frac{d}{dx}\\left(e^{x}\\right)",
+        "image": "images/841.png",
+        "type": "mixed"
+    },
+    {
+        "id": 842,
+        "latex": "e^{x} + 7y^2 + 8y + 3",
+        "image": "images/842.png",
+        "type": "mixed"
+    },
+    {
+        "id": 843,
+        "latex": "\\pi 4^2 + 9y^2 + 6y + 2",
+        "image": "images/843.png",
+        "type": "mixed"
+    },
+    {
+        "id": 844,
+        "latex": "10y^2 + 3y + 3 + \\cos(x)",
+        "image": "images/844.png",
+        "type": "mixed"
+    },
+    {
+        "id": 846,
+        "latex": "\\frac{\\cos(y)}{10x^2 + 8x + 8}",
+        "image": "images/846.png",
+        "type": "mixed"
+    },
+    {
+        "id": 848,
+        "latex": "\\sin(y) + 3x^2 + 5x + 6",
+        "image": "images/848.png",
+        "type": "mixed"
+    },
+    {
+        "id": 850,
+        "latex": "a_n = 5 + (n-1)7",
+        "image": "images/850.png",
+        "type": "mixed"
+    },
+    {
+        "id": 851,
+        "latex": "\\tan(y) + 5x^2 + 2x + 1",
+        "image": "images/851.png",
+        "type": "mixed"
+    },
+    {
+        "id": 852,
+        "latex": "\\frac{d}{dx}\\left(2^{x}\\right)",
+        "image": "images/852.png",
+        "type": "mixed"
+    },
+    {
+        "id": 853,
+        "latex": "\\int \\cos(y) \\, dx",
+        "image": "images/853.png",
+        "type": "mixed"
+    },
+    {
+        "id": 854,
+        "latex": "\\pi 9^2 + 7y^2 + 4y + 2",
+        "image": "images/854.png",
+        "type": "mixed"
+    },
+    {
+        "id": 855,
+        "latex": "\\pi 7^2 + 6x^2 + 6x + 2",
+        "image": "images/855.png",
+        "type": "mixed"
+    },
+    {
+        "id": 856,
+        "latex": "\\pi 5^2 + 7x^2 + 2x + 10",
+        "image": "images/856.png",
+        "type": "mixed"
+    },
+    {
+        "id": 857,
+        "latex": "\\frac{\\sin(y)}{2y^2 + 1y + 8}",
+        "image": "images/857.png",
+        "type": "mixed"
+    },
+    {
+        "id": 858,
+        "latex": "\\pi 10^2 + 4y^2 + 5y + 5",
+        "image": "images/858.png",
+        "type": "mixed"
+    },
+    {
+        "id": 859,
+        "latex": "\\pi 4^2 + 2y^2 + 8y + 9",
+        "image": "images/859.png",
+        "type": "mixed"
+    },
+    {
+        "id": 860,
+        "latex": "\\frac{\\cos(x)}{4x^2 + 4x + 8}",
+        "image": "images/860.png",
+        "type": "mixed"
+    },
+    {
+        "id": 861,
+        "latex": "\\frac{d}{dy}\\left(e^{x}\\right)",
+        "image": "images/861.png",
+        "type": "mixed"
+    },
+    {
+        "id": 862,
+        "latex": "6x^2 + 5x + 10 + \\tan(y)",
+        "image": "images/862.png",
+        "type": "mixed"
+    },
+    {
+        "id": 863,
+        "latex": "\\pi 1^2 + 9x^2 + 8x + 8",
+        "image": "images/863.png",
+        "type": "mixed"
+    },
+    {
+        "id": 864,
+        "latex": "1x^2 + 4x + 5 + \\cos(y)",
+        "image": "images/864.png",
+        "type": "mixed"
+    },
+    {
+        "id": 865,
+        "latex": "\\frac{d}{dx}\\left(\\tan(x)\\right)",
+        "image": "images/865.png",
+        "type": "mixed"
+    },
+    {
+        "id": 867,
+        "latex": "\\frac{d}{dx}\\left(2^{y}\\right)",
+        "image": "images/867.png",
+        "type": "mixed"
+    },
+    {
+        "id": 868,
+        "latex": "\\pi 9^2 + 5x^2 + 2x + 8",
+        "image": "images/868.png",
+        "type": "mixed"
+    },
+    {
+        "id": 869,
+        "latex": "\\frac{\\tan(x)}{2x^2 + 4x + 7}",
+        "image": "images/869.png",
+        "type": "mixed"
+    },
+    {
+        "id": 870,
+        "latex": "\\frac{\\tan(x)}{4x^2 + 4x + 4}",
+        "image": "images/870.png",
+        "type": "mixed"
+    },
+    {
+        "id": 871,
+        "latex": "\\int \\sin(y) \\, dx",
+        "image": "images/871.png",
+        "type": "mixed"
+    },
+    {
+        "id": 872,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/872.png",
+        "type": "mixed"
+    },
+    {
+        "id": 873,
+        "latex": "a_n = 3 + (n-1)1",
+        "image": "images/873.png",
+        "type": "mixed"
+    },
+    {
+        "id": 874,
+        "latex": "\\pi 3^2 + 3y^2 + 3y + 10",
+        "image": "images/874.png",
+        "type": "mixed"
+    },
+    {
+        "id": 876,
+        "latex": "4y^2 + 1y + 3 + \\ln(x)",
+        "image": "images/876.png",
+        "type": "mixed"
+    },
+    {
+        "id": 877,
+        "latex": "\\frac{\\tan(y)}{7y^2 + 9y + 3}",
+        "image": "images/877.png",
+        "type": "mixed"
+    },
+    {
+        "id": 878,
+        "latex": "\\frac{d}{dy}\\left(\\frac{3x^2 + 3x + 8}{8y^2 + 6y + 8}\\right)",
+        "image": "images/878.png",
+        "type": "mixed"
+    },
+    {
+        "id": 879,
+        "latex": "2x^2 + 3x + 6 + \\sin(y)",
+        "image": "images/879.png",
+        "type": "mixed"
+    },
+    {
+        "id": 880,
+        "latex": "\\frac{d}{dx}\\left(9x^2 + 8x + 6\\right)",
+        "image": "images/880.png",
+        "type": "mixed"
+    },
+    {
+        "id": 881,
+        "latex": "\\int \\sin(y) \\, dx",
+        "image": "images/881.png",
+        "type": "mixed"
+    },
+    {
+        "id": 882,
+        "latex": "3x^2 + 10x + 3 + \\cos(x)",
+        "image": "images/882.png",
+        "type": "mixed"
+    },
+    {
+        "id": 884,
+        "latex": "\\frac{d}{dx}\\left(\\tan(x)\\right)",
+        "image": "images/884.png",
+        "type": "mixed"
+    },
+    {
+        "id": 885,
+        "latex": "\\frac{\\tan(y)}{3y^2 + 9y + 8}",
+        "image": "images/885.png",
+        "type": "mixed"
+    },
+    {
+        "id": 886,
+        "latex": "2y^2 + 4y + 6 + e^{x}",
+        "image": "images/886.png",
+        "type": "mixed"
+    },
+    {
+        "id": 887,
+        "latex": "a_n = 3 + (n-1)3",
+        "image": "images/887.png",
+        "type": "mixed"
+    },
+    {
+        "id": 888,
+        "latex": "\\pi 3^2 + 9x^2 + 2x + 1",
+        "image": "images/888.png",
+        "type": "mixed"
+    },
+    {
+        "id": 889,
+        "latex": "a_n = 10 + (n-1)2",
+        "image": "images/889.png",
+        "type": "mixed"
+    },
+    {
+        "id": 890,
+        "latex": "\\frac{d}{dx}\\left(\\frac{5x^2 + 10x + 9}{9x^2 + 5x + 5}\\right)",
+        "image": "images/890.png",
+        "type": "mixed"
+    },
+    {
+        "id": 891,
+        "latex": "\\frac{d}{dx}\\left(\\tan(y)\\right)",
+        "image": "images/891.png",
+        "type": "mixed"
+    },
+    {
+        "id": 892,
+        "latex": "\\pi 2^2 + 8x^2 + 4x + 1",
+        "image": "images/892.png",
+        "type": "mixed"
+    },
+    {
+        "id": 894,
+        "latex": "\\ln(y) + 10x^2 + 6x + 8",
+        "image": "images/894.png",
+        "type": "mixed"
+    },
+    {
+        "id": 896,
+        "latex": "7y^2 + 3y + 2 + \\sin(x)",
+        "image": "images/896.png",
+        "type": "mixed"
+    },
+    {
+        "id": 897,
+        "latex": "a_n = 8 + (n-1)8",
+        "image": "images/897.png",
+        "type": "mixed"
+    },
+    {
+        "id": 898,
+        "latex": "a_n = 6 + (n-1)4",
+        "image": "images/898.png",
+        "type": "mixed"
+    },
+    {
+        "id": 899,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/899.png",
+        "type": "mixed"
+    },
+    {
+        "id": 900,
+        "latex": "\\frac{\\sin(y)}{8x^2 + 2x + 7}",
+        "image": "images/900.png",
+        "type": "mixed"
+    },
+    {
+        "id": 901,
+        "latex": "\\pi 10^2 + 2y^2 + 8y + 4",
+        "image": "images/901.png",
+        "type": "mixed"
+    },
+    {
+        "id": 902,
+        "latex": "\\pi 10^2 + 7y^2 + 9y + 1",
+        "image": "images/902.png",
+        "type": "mixed"
+    },
+    {
+        "id": 903,
+        "latex": "\\pi 9^2 + 9x^2 + 9x + 8",
+        "image": "images/903.png",
+        "type": "mixed"
+    },
+    {
+        "id": 904,
+        "latex": "\\pi 10^2 + 2x^2 + 6x + 6",
+        "image": "images/904.png",
+        "type": "mixed"
+    },
+    {
+        "id": 905,
+        "latex": "2y^2 + 7y + 6 + \\sin(x)",
+        "image": "images/905.png",
+        "type": "mixed"
+    },
+    {
+        "id": 906,
+        "latex": "7x^2 + 3x + 10 + \\cos(x)",
+        "image": "images/906.png",
+        "type": "mixed"
+    },
+    {
+        "id": 907,
+        "latex": "\\int 7y^2 + 1y + 6 \\, dx",
+        "image": "images/907.png",
+        "type": "mixed"
+    },
+    {
+        "id": 908,
+        "latex": "\\pi 9^2 + 6y^2 + 10y + 9",
+        "image": "images/908.png",
+        "type": "mixed"
+    },
+    {
+        "id": 909,
+        "latex": "a_n = 9 + (n-1)10",
+        "image": "images/909.png",
+        "type": "mixed"
+    },
+    {
+        "id": 910,
+        "latex": "\\frac{d}{dy}\\left(\\tan(y)\\right)",
+        "image": "images/910.png",
+        "type": "mixed"
+    },
+    {
+        "id": 911,
+        "latex": "\\frac{d}{dy}\\left(2^{x}\\right)",
+        "image": "images/911.png",
+        "type": "mixed"
+    },
+    {
+        "id": 912,
+        "latex": "\\pi 2^2 + 6y^2 + 3y + 6",
+        "image": "images/912.png",
+        "type": "mixed"
+    },
+    {
+        "id": 913,
+        "latex": "\\frac{\\tan(x)}{7y^2 + 4y + 10}",
+        "image": "images/913.png",
+        "type": "mixed"
+    },
+    {
+        "id": 914,
+        "latex": "\\pi 1^2 + 6x^2 + 3x + 4",
+        "image": "images/914.png",
+        "type": "mixed"
+    },
+    {
+        "id": 915,
+        "latex": "\\pi 2^2 + 9x^2 + 10x + 5",
+        "image": "images/915.png",
+        "type": "mixed"
+    },
+    {
+        "id": 916,
+        "latex": "7x^2 + 2x + 2 + \\cos(y)",
+        "image": "images/916.png",
+        "type": "mixed"
+    },
+    {
+        "id": 917,
+        "latex": "\\pi 1^2 + 7x^2 + 7x + 1",
+        "image": "images/917.png",
+        "type": "mixed"
+    },
+    {
+        "id": 918,
+        "latex": "\\frac{\\cos(x)}{5x^2 + 2x + 3}",
+        "image": "images/918.png",
+        "type": "mixed"
+    },
+    {
+        "id": 922,
+        "latex": "\\frac{d}{dx}\\left(\\frac{8x^2 + 8x + 5}{2y^2 + 2y + 2}\\right)",
+        "image": "images/922.png",
+        "type": "mixed"
+    },
+    {
+        "id": 923,
+        "latex": "\\frac{d}{dx}\\left(\\frac{4x^2 + 10x + 5}{8y^2 + 1y + 3}\\right)",
+        "image": "images/923.png",
+        "type": "mixed"
+    },
+    {
+        "id": 924,
+        "latex": "\\frac{d}{dy}\\left(\\frac{8x^2 + 8x + 7}{6y^2 + 7y + 5}\\right)",
+        "image": "images/924.png",
+        "type": "mixed"
+    },
+    {
+        "id": 925,
+        "latex": "7y^2 + 8y + 8 + \\tan(y)",
+        "image": "images/925.png",
+        "type": "mixed"
+    },
+    {
+        "id": 927,
+        "latex": "\\frac{\\sin(y)}{10x^2 + 7x + 1}",
+        "image": "images/927.png",
+        "type": "mixed"
+    },
+    {
+        "id": 928,
+        "latex": "\\frac{\\cos(y)}{5y^2 + 3y + 8}",
+        "image": "images/928.png",
+        "type": "mixed"
+    },
+    {
+        "id": 929,
+        "latex": "a_n = 1 + (n-1)5",
+        "image": "images/929.png",
+        "type": "mixed"
+    },
+    {
+        "id": 931,
+        "latex": "a_n = 5 + (n-1)3",
+        "image": "images/931.png",
+        "type": "mixed"
+    },
+    {
+        "id": 932,
+        "latex": "\\int 1y^2 + 4y + 10 \\, dx",
+        "image": "images/932.png",
+        "type": "mixed"
+    },
+    {
+        "id": 933,
+        "latex": "3x^2 + 1x + 3 + \\cos(x)",
+        "image": "images/933.png",
+        "type": "mixed"
+    },
+    {
+        "id": 934,
+        "latex": "\\pi 6^2 + 10y^2 + 4y + 7",
+        "image": "images/934.png",
+        "type": "mixed"
+    },
+    {
+        "id": 935,
+        "latex": "9y^2 + 7y + 1 + \\tan(x)",
+        "image": "images/935.png",
+        "type": "mixed"
+    },
+    {
+        "id": 936,
+        "latex": "5x^2 + 5x + 1 + \\cos(x)",
+        "image": "images/936.png",
+        "type": "mixed"
+    },
+    {
+        "id": 937,
+        "latex": "\\frac{d}{dx}\\left(e^{y}\\right)",
+        "image": "images/937.png",
+        "type": "mixed"
+    },
+    {
+        "id": 938,
+        "latex": "\\pi 2^2 + 8y^2 + 10y + 5",
+        "image": "images/938.png",
+        "type": "mixed"
+    },
+    {
+        "id": 940,
+        "latex": "\\frac{d}{dy}\\left(\\sin(y)\\right)",
+        "image": "images/940.png",
+        "type": "mixed"
+    },
+    {
+        "id": 941,
+        "latex": "\\pi 5^2 + 7x^2 + 4x + 2",
+        "image": "images/941.png",
+        "type": "mixed"
+    },
+    {
+        "id": 943,
+        "latex": "\\frac{d}{dy}\\left(\\sin(y)\\right)",
+        "image": "images/943.png",
+        "type": "mixed"
+    },
+    {
+        "id": 944,
+        "latex": "\\frac{d}{dy}\\left(3y^2 + 2y + 8\\right)",
+        "image": "images/944.png",
+        "type": "mixed"
+    },
+    {
+        "id": 945,
+        "latex": "\\frac{\\cos(x)}{2y^2 + 3y + 3}",
+        "image": "images/945.png",
+        "type": "mixed"
+    },
+    {
+        "id": 947,
+        "latex": "\\ln(x) + 10y^2 + 7y + 4",
+        "image": "images/947.png",
+        "type": "mixed"
+    },
+    {
+        "id": 948,
+        "latex": "\\frac{d}{dy}\\left(\\cos(y)\\right)",
+        "image": "images/948.png",
+        "type": "mixed"
+    },
+    {
+        "id": 949,
+        "latex": "6x^2 + 4x + 10 + \\tan(x)",
+        "image": "images/949.png",
+        "type": "mixed"
+    },
+    {
+        "id": 950,
+        "latex": "\\frac{d}{dx}\\left(\\frac{6x^2 + 2x + 1}{10x^2 + 10x + 9}\\right)",
+        "image": "images/950.png",
+        "type": "mixed"
+    },
+    {
+        "id": 952,
+        "latex": "\\frac{d}{dx}\\left(\\cos(y)\\right)",
+        "image": "images/952.png",
+        "type": "mixed"
+    },
+    {
+        "id": 953,
+        "latex": "a_n = 6 + (n-1)7",
+        "image": "images/953.png",
+        "type": "mixed"
+    },
+    {
+        "id": 954,
+        "latex": "e^{y} + \\sin(y)",
+        "image": "images/954.png",
+        "type": "mixed"
+    },
+    {
+        "id": 955,
+        "latex": "6y^2 + 3y + 1 + \\sin(x)",
+        "image": "images/955.png",
+        "type": "mixed"
+    },
+    {
+        "id": 956,
+        "latex": "\\frac{d}{dx}\\left(\\frac{6y^2 + 2y + 5}{4x^2 + 1x + 8}\\right)",
+        "image": "images/956.png",
+        "type": "mixed"
+    },
+    {
+        "id": 957,
+        "latex": "\\frac{d}{dx}\\left(2^{y}\\right)",
+        "image": "images/957.png",
+        "type": "mixed"
+    },
+    {
+        "id": 958,
+        "latex": "\\int 3x^2 + 3x + 7 \\, dx",
+        "image": "images/958.png",
+        "type": "mixed"
+    },
+    {
+        "id": 959,
+        "latex": "4x^2 + 9x + 5 + \\sin(x)",
+        "image": "images/959.png",
+        "type": "mixed"
+    },
+    {
+        "id": 960,
+        "latex": "\\frac{\\cos(x)}{1x^2 + 7x + 1}",
+        "image": "images/960.png",
+        "type": "mixed"
+    },
+    {
+        "id": 961,
+        "latex": "\\frac{\\tan(y)}{10y^2 + 3y + 6}",
+        "image": "images/961.png",
+        "type": "mixed"
+    },
+    {
+        "id": 962,
+        "latex": "\\frac{\\tan(x)}{5y^2 + 9y + 7}",
+        "image": "images/962.png",
+        "type": "mixed"
+    },
+    {
+        "id": 963,
+        "latex": "\\frac{\\tan(y)}{9x^2 + 2x + 3}",
+        "image": "images/963.png",
+        "type": "mixed"
+    },
+    {
+        "id": 964,
+        "latex": "\\frac{d}{dy}\\left(2x^2 + 5x + 9\\right)",
+        "image": "images/964.png",
+        "type": "mixed"
+    },
+    {
+        "id": 965,
+        "latex": "\\frac{d}{dy}\\left(\\sin(y)\\right)",
+        "image": "images/965.png",
+        "type": "mixed"
+    },
+    {
+        "id": 966,
+        "latex": "e^{x} + \\tan(x)",
+        "image": "images/966.png",
+        "type": "mixed"
+    },
+    {
+        "id": 967,
+        "latex": "\\pi 6^2 + 10y^2 + 1y + 6",
+        "image": "images/967.png",
+        "type": "mixed"
+    },
+    {
+        "id": 968,
+        "latex": "\\pi 3^2 + 6x^2 + 9x + 3",
+        "image": "images/968.png",
+        "type": "mixed"
+    },
+    {
+        "id": 969,
+        "latex": "a_n = 3 + (n-1)2",
+        "image": "images/969.png",
+        "type": "mixed"
+    },
+    {
+        "id": 970,
+        "latex": "\\frac{d}{dx}\\left(\\sin(y)\\right)",
+        "image": "images/970.png",
+        "type": "mixed"
+    },
+    {
+        "id": 971,
+        "latex": "a_n = 9 + (n-1)8",
+        "image": "images/971.png",
+        "type": "mixed"
+    },
+    {
+        "id": 972,
+        "latex": "\\frac{\\tan(y)}{8y^2 + 10y + 8}",
+        "image": "images/972.png",
+        "type": "mixed"
+    },
+    {
+        "id": 973,
+        "latex": "\\ln(x) + \\tan(x)",
+        "image": "images/973.png",
+        "type": "mixed"
+    },
+    {
+        "id": 974,
+        "latex": "\\int \\cos(y) \\, dx",
+        "image": "images/974.png",
+        "type": "mixed"
+    },
+    {
+        "id": 975,
+        "latex": "\\int 2^{x} \\, dx",
+        "image": "images/975.png",
+        "type": "mixed"
+    },
+    {
+        "id": 976,
+        "latex": "\\int \\tan(y) \\, dx",
+        "image": "images/976.png",
+        "type": "mixed"
+    },
+    {
+        "id": 977,
+        "latex": "a_n = 1 + (n-1)2",
+        "image": "images/977.png",
+        "type": "mixed"
+    },
+    {
+        "id": 978,
+        "latex": "a_n = 4 + (n-1)4",
+        "image": "images/978.png",
+        "type": "mixed"
+    },
+    {
+        "id": 979,
+        "latex": "3y^2 + 4y + 8 + \\cos(x)",
+        "image": "images/979.png",
+        "type": "mixed"
+    },
+    {
+        "id": 980,
+        "latex": "a_n = 7 + (n-1)4",
+        "image": "images/980.png",
+        "type": "mixed"
+    },
+    {
+        "id": 981,
+        "latex": "a_n = 8 + (n-1)1",
+        "image": "images/981.png",
+        "type": "mixed"
+    },
+    {
+        "id": 982,
+        "latex": "2y^2 + 3y + 8 + \\cos(y)",
+        "image": "images/982.png",
+        "type": "mixed"
+    },
+    {
+        "id": 983,
+        "latex": "a_n = 1 + (n-1)1",
+        "image": "images/983.png",
+        "type": "mixed"
+    },
+    {
+        "id": 984,
+        "latex": "\\int \\tan(x) \\, dx",
+        "image": "images/984.png",
+        "type": "mixed"
+    },
+    {
+        "id": 985,
+        "latex": "\\frac{\\sin(y)}{10x^2 + 10x + 6}",
+        "image": "images/985.png",
+        "type": "mixed"
+    },
+    {
+        "id": 986,
+        "latex": "\\frac{\\sin(x)}{2y^2 + 3y + 7}",
+        "image": "images/986.png",
+        "type": "mixed"
+    },
+    {
+        "id": 989,
+        "latex": "\\frac{\\sin(x)}{7y^2 + 7y + 10}",
+        "image": "images/989.png",
+        "type": "mixed"
+    },
+    {
+        "id": 991,
+        "latex": "\\tan(y) + 1x^2 + 2x + 1",
+        "image": "images/991.png",
+        "type": "mixed"
+    },
+    {
+        "id": 992,
+        "latex": "3y^2 + 4y + 2 + 2^{y}",
+        "image": "images/992.png",
+        "type": "mixed"
+    },
+    {
+        "id": 993,
+        "latex": "\\pi 2^2 + 6y^2 + 7y + 6",
+        "image": "images/993.png",
+        "type": "mixed"
+    },
+    {
+        "id": 994,
+        "latex": "\\pi 1^2 + 2y^2 + 8y + 1",
+        "image": "images/994.png",
+        "type": "mixed"
+    },
+    {
+        "id": 995,
+        "latex": "\\int 2^{y} \\, dx",
+        "image": "images/995.png",
+        "type": "mixed"
+    },
+    {
+        "id": 996,
+        "latex": "\\int \\sin(x) \\, dx",
+        "image": "images/996.png",
+        "type": "mixed"
+    },
+    {
+        "id": 997,
+        "latex": "10x^2 + 1x + 7 + \\tan(y)",
+        "image": "images/997.png",
+        "type": "mixed"
+    },
+    {
+        "id": 998,
+        "latex": "a_n = 10 + (n-1)3",
+        "image": "images/998.png",
+        "type": "mixed"
+    },
+    {
+        "id": 999,
+        "latex": "5x^2 + 3x + 5 + \\tan(y)",
+        "image": "images/999.png",
+        "type": "mixed"
+    }
+]
